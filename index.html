@@ -1,0 +1,2989 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth scroll-pt-24 overflow-x-clip">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#faf7f2">
+<meta name="description" content="The S-ACE Consultancy &amp; Services &amp; Trading — tourism, architecture, interiors and merchandise procurement across Odisha.">
+<title>The S-ACE | Come with a vision, Accomplishment is our Mission</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        ivory: '#faf7f2',
+        cream: '#f4ede2',
+        sand: '#e9dfd0',
+        stone: '#766a5c',
+        orange: {
+          DEFAULT: '#ff6b35',
+          dark: '#d94e14',
+        },
+        teal: '#0d9488',
+        ink: '#162133',
+        muted: '#4d5b70',
+        navy: '#0d1726',
+      },
+      fontFamily: {
+        serif: ['"Newsreader"', 'Georgia', 'serif'],
+        sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+        mono: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+      },
+      boxShadow: {
+        editorial: '0 28px 60px -18px rgba(13, 23, 38, 0.16)',
+        subtle: '0 8px 24px rgba(13, 23, 38, 0.06)',
+        btn: '0 10px 24px -6px rgba(217, 78, 20, 0.35)',
+      },
+    },
+  },
+};
+</script>
+<style>
+  .i { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 1.55; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+  .i .f { fill: currentColor; stroke: none; }
+  .enq-step-enter { animation: enqFadeSlide 280ms cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+  @keyframes enqFadeSlide {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .enq-option { transition: border-color 180ms ease, background-color 180ms ease, color 180ms ease; }
+  .enq-token {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.25rem;
+    font-family: "Newsreader", Georgia, serif;
+    font-style: italic;
+    font-weight: 500;
+    color: #d94e14;
+    border-bottom: 1.5px solid rgba(217, 78, 20, 0.42);
+    padding: 0 2px 1px;
+    transition: border-color 180ms ease, color 180ms ease, background-color 180ms ease;
+    cursor: pointer;
+    background: transparent;
+  }
+  .enq-token:hover,
+  .enq-token[aria-expanded="true"] {
+    color: #162133;
+    border-bottom-color: #d94e14;
+    background-color: rgba(255, 107, 53, 0.08);
+  }
+  .enq-line-input {
+    width: 100%;
+    background: transparent;
+    border: 0;
+    border-bottom: 1px solid rgba(22, 33, 51, 0.22);
+    border-radius: 0;
+    padding: 0.5rem 0;
+    color: #162133;
+    outline: none;
+    transition: border-color 200ms ease;
+  }
+  .enq-line-input::placeholder {
+    color: rgba(77, 91, 112, 0.62);
+    font-style: italic;
+  }
+  .enq-line-input:focus {
+    border-bottom-color: #d94e14;
+  }
+  .reveal-line { transition: opacity 600ms cubic-bezier(0.22, 1, 0.36, 1), transform 600ms cubic-bezier(0.22, 1, 0.36, 1); }
+
+  /* Lenis Smooth Scroll integration */
+  html.lenis, html.lenis body { height: auto; }
+  .lenis.lenis-smooth { scroll-behavior: auto !important; }
+  .lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+  .lenis.lenis-stopped { overflow: hidden; }
+
+  /* Editorial split-line mask */
+  .split-line-wrap { display: inline-block; overflow: hidden; vertical-align: bottom; }
+  .split-line-inner { display: inline-block; will-change: transform; }
+
+  /* Subtle hero scroll cue */
+  @keyframes scrollHairline {
+    0% { transform: scaleY(0); transform-origin: top center; opacity: 0; }
+    35% { transform: scaleY(1); transform-origin: top center; opacity: 0.85; }
+    70% { transform: scaleY(1); transform-origin: bottom center; opacity: 0.85; }
+    100% { transform: scaleY(0); transform-origin: bottom center; opacity: 0; }
+  }
+  .hero-scroll-line { animation: scrollHairline 2.4s cubic-bezier(0.65, 0, 0.35, 1) infinite; }
+
+  /* Refined editorial micro-interactions */
+  .service-cta svg,
+  .cta-arrow svg { transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1); }
+  .service-cta:hover svg,
+  .cta-arrow:hover svg { transform: translateX(4px); }
+
+  /* Dynamic Section-Aware Header Themes */
+  #siteHeader {
+    transition: background-color 320ms ease, border-color 320ms ease, box-shadow 320ms ease, backdrop-filter 320ms ease;
+  }
+  #siteHeader .header-logo-wrap {
+    transition: background-color 300ms ease, padding 300ms ease;
+  }
+  #siteHeader[data-header-theme="transparent-dark"] {
+    background-color: transparent;
+    border-bottom-color: transparent;
+    backdrop-filter: none;
+    box-shadow: none;
+  }
+  #siteHeader[data-header-theme="transparent-dark"] .header-logo-wrap,
+  #siteHeader[data-header-theme="dark"] .header-logo-wrap {
+    background-color: rgba(250, 247, 242, 0.94);
+    padding: 0.28rem 0.65rem;
+  }
+  #siteHeader[data-header-theme="transparent-dark"] #navLinks .nav-link,
+  #siteHeader[data-header-theme="dark"] #navLinks .nav-link {
+    color: rgba(250, 247, 242, 0.82);
+  }
+  #siteHeader[data-header-theme="transparent-dark"] #navLinks .nav-link:hover,
+  #siteHeader[data-header-theme="transparent-dark"] #navLinks .nav-link.after\:scale-x-100,
+  #siteHeader[data-header-theme="dark"] #navLinks .nav-link:hover,
+  #siteHeader[data-header-theme="dark"] #navLinks .nav-link.after\:scale-x-100 {
+    color: #ffffff;
+  }
+  #siteHeader[data-header-theme="transparent-dark"] .header-icon-btn,
+  #siteHeader[data-header-theme="dark"] .header-icon-btn {
+    border-color: rgba(250, 247, 242, 0.28);
+    color: #faf7f2;
+  }
+  #siteHeader[data-header-theme="transparent-dark"] .header-icon-btn:hover,
+  #siteHeader[data-header-theme="dark"] .header-icon-btn:hover {
+    border-color: #ff6b35;
+    color: #ff6b35;
+  }
+  #siteHeader[data-header-theme="transparent-dark"] .header-phone-btn {
+    background-color: rgba(13, 23, 38, 0.45);
+    border: 1px solid rgba(250, 247, 242, 0.3);
+    color: #faf7f2;
+  }
+  #siteHeader[data-header-theme="light"] {
+    background-color: rgba(250, 247, 242, 0.94);
+    border-bottom-color: rgba(22, 33, 51, 0.12);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 8px 24px rgba(13, 23, 38, 0.05);
+  }
+  #siteHeader[data-header-theme="dark"] {
+    background-color: rgba(13, 23, 38, 0.88);
+    border-bottom-color: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  }
+  #siteHeader[data-header-theme="dark"] .header-phone-btn {
+    background-color: rgba(255, 107, 53, 0.16);
+    border: 1px solid rgba(255, 107, 53, 0.45);
+    color: #ffffff;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .enq-step-enter { animation: none !important; }
+    .reveal-line { transition: none !important; opacity: 1 !important; transform: none !important; }
+    .hero-scroll-line { animation: none !important; opacity: 0.5 !important; transform: none !important; }
+    .blueprint-layer,
+    .match-cut-layer { display: none !important; }
+    #archPhoto,
+    #interiorPhoto { opacity: 1 !important; clip-path: none !important; filter: none !important; }
+  }
+
+  /* Experience 02: Blueprint to Built Architecture */
+  #archBlueprintSvg path,
+  #archBlueprintSvg line,
+  #archBlueprintSvg rect {
+    vector-effect: non-scaling-stroke;
+  }
+</style>
+</head>
+<body class="bg-ivory text-ink font-sans antialiased overflow-x-clip selection:bg-orange selection:text-white">
+
+<!-- Header -->
+<header id="siteHeader" data-header-theme="transparent-dark" class="fixed top-0 left-0 right-0 z-50 h-[72px] md:h-[78px] border-b border-transparent flex items-center">
+  <div class="w-full max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-8 xl:px-12 flex items-center justify-between gap-3 lg:gap-4 xl:gap-6 min-w-0">
+    <a href="#home" aria-label="The S-ACE home" class="header-logo-wrap flex items-center shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-dark focus-visible:ring-offset-2">
+      <img src="Modern Orange-Blue Skyline Logo.png" alt="The S-ACE Consultancy &amp; Services &amp; Trading" class="h-9 sm:h-10 md:h-[42px] w-auto object-contain">
+    </a>
+
+    <!-- Desktop Navigation -->
+    <nav id="navLinks" aria-label="Primary navigation" class="hidden lg:flex items-center gap-4 xl:gap-6 2xl:gap-7 text-[12.5px] font-medium tracking-[0.02em] whitespace-nowrap min-w-0">
+      <a href="#home" data-nav="home" class="nav-link relative py-2 text-ink hover:text-orange-dark transition-colors after:content-[''] after:absolute after:left-0 after:right-0 after:bottom-0 after:h-[1.5px] after:bg-orange-dark after:scale-x-100 after:transition-transform after:origin-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-dark">Home</a>
+      <a href="#tourism" data-nav="tourism" class="nav-link relative py-2 text-muted hover:text-ink transition-colors after:content-[''] after:absolute after:left-0 after:right-0 after:bottom-0 after:h-[1.5px] after:bg-orange-dark after:scale-x-0 hover:after:scale-x-100 after:transition-transform after:origin-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-dark">Tourism &amp; Hospitality</a>
+      <a href="#architecture" data-nav="architecture" class="nav-link relative py-2 text-muted hover:text-ink transition-colors after:content-[''] after:absolute after:left-0 after:right-0 after:bottom-0 after:h-[1.5px] after:bg-orange-dark after:scale-x-0 hover:after:scale-x-100 after:transition-transform after:origin-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-dark">Architecture &amp; Civil</a>
+      <a href="#interior" data-nav="interior" class="nav-link relative py-2 text-muted hover:text-ink transition-colors after:content-[''] after:absolute after:left-0 after:right-0 after:bottom-0 after:h-[1.5px] after:bg-orange-dark after:scale-x-0 hover:after:scale-x-100 after:transition-transform after:origin-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-dark">Interior Design</a>
+      <a href="#souvenirs" data-nav="souvenirs" class="nav-link relative py-2 text-muted hover:text-ink transition-colors after:content-[''] after:absolute after:left-0 after:right-0 after:bottom-0 after:h-[1.5px] after:bg-orange-dark after:scale-x-0 hover:after:scale-x-100 after:transition-transform after:origin-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-dark">Souvenirs &amp; Shop</a>
+      <a href="#contact" data-nav="contact" class="nav-link relative py-2 text-muted hover:text-ink transition-colors after:content-[''] after:absolute after:left-0 after:right-0 after:bottom-0 after:h-[1.5px] after:bg-orange-dark after:scale-x-0 hover:after:scale-x-100 after:transition-transform after:origin-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-dark">Contact Us</a>
+    </nav>
+
+    <!-- Actions -->
+    <div class="flex items-center gap-2.5 sm:gap-3 shrink-0">
+      <a href="tel:+918079970799" class="header-phone-btn hidden sm:inline-flex items-center justify-center gap-2 bg-navy hover:bg-orange-dark text-white text-[11.5px] font-mono tracking-[0.02em] px-3.5 xl:px-4 py-2.5 transition-colors duration-200 whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-dark focus-visible:ring-offset-2">
+        <svg class="i text-[14px] text-orange" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg>
+        <span>+91 80799 70799</span>
+      </a>
+      <a href="#souvenirs" aria-label="Souvenirs inquiry cart" class="header-icon-btn relative w-10 h-10 border border-ink/20 grid place-items-center text-ink hover:border-orange-dark hover:text-orange-dark transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-dark">
+        <svg class="i text-[18px]" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.5 11h10L20 7H6M9 20h.01M17 20h.01"/></svg>
+        <b id="cartCount" class="absolute -right-1.5 -top-1.5 bg-orange-dark text-white rounded-full text-[10px] w-[18px] h-[18px] grid place-items-center font-mono font-semibold">0</b>
+      </a>
+      <button id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false" class="header-icon-btn lg:hidden w-10 h-10 border border-ink/20 grid place-items-center text-ink bg-transparent cursor-pointer hover:border-orange-dark transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-dark">
+        <svg id="menuIconOpen" class="i text-xl" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg id="menuIconClose" class="i text-xl hidden" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobileMenu" class="hidden lg:hidden absolute top-[72px] md:top-[78px] left-0 right-0 bg-ivory border-b border-ink/15 shadow-subtle px-6 py-5 flex-col gap-0.5 z-50">
+    <a href="#home" data-mobile-nav="home" class="py-3.5 text-[14px] font-semibold tracking-[0.03em] text-orange-dark border-b border-ink/10">Home</a>
+    <a href="#tourism" data-mobile-nav="tourism" class="py-3.5 text-[14px] font-medium tracking-[0.03em] text-ink hover:text-orange-dark border-b border-ink/10">Tourism &amp; Hospitality</a>
+    <a href="#architecture" data-mobile-nav="architecture" class="py-3.5 text-[14px] font-medium tracking-[0.03em] text-ink hover:text-orange-dark border-b border-ink/10">Architecture &amp; Civil</a>
+    <a href="#interior" data-mobile-nav="interior" class="py-3.5 text-[14px] font-medium tracking-[0.03em] text-ink hover:text-orange-dark border-b border-ink/10">Interior Design</a>
+    <a href="#souvenirs" data-mobile-nav="souvenirs" class="py-3.5 text-[14px] font-medium tracking-[0.03em] text-ink hover:text-orange-dark border-b border-ink/10">Souvenirs &amp; Shop</a>
+    <a href="#contact" data-mobile-nav="contact" class="py-3.5 text-[14px] font-medium tracking-[0.03em] text-ink hover:text-orange-dark">Contact Us</a>
+    <a href="tel:+918079970799" class="mt-4 sm:hidden inline-flex items-center justify-center gap-2 bg-navy hover:bg-orange-dark text-white text-sm font-mono px-5 py-3.5 transition-colors">
+      <svg class="i text-base text-orange" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg>
+      +91 80799 70799
+    </a>
+  </div>
+
+  <!-- Editorial Scroll Progress Hairline -->
+  <div id="scrollProgress" aria-hidden="true" class="pointer-events-none absolute bottom-0 left-0 right-0 h-[1.5px] bg-orange-dark/80 origin-left scale-x-0"></div>
+</header>
+
+<main id="home">
+  <!-- Hero: Full-Bleed Editorial Architectural Plate -->
+  <section id="heroSection" class="relative w-full bg-navy text-white overflow-hidden min-h-[92svh] sm:min-h-[660px] lg:min-h-[720px] xl:min-h-[760px] flex items-end lg:items-center">
+    <!-- Full-Bleed Architectural Photograph -->
+    <div id="heroMediaWrap" class="absolute inset-0 overflow-hidden">
+      <img
+        id="heroImage"
+        src="extra images/Luxury Resort at Dusk with Fountain and Palms.png"
+        alt="Contemporary Odisha hospitality architecture at dusk featuring carved stone heritage facade, illuminated glass pavilion, and palm-lined courtyard"
+        fetchpriority="high"
+        decoding="async"
+        class="w-full h-full object-cover object-[72%_center] sm:object-[64%_center] lg:object-[60%_center] select-none"
+      >
+      <!-- Cinematic Opening Veil (fades out on JS init; opacity-0 by default so no-JS is never blocked) -->
+      <div id="heroVeil" aria-hidden="true" class="absolute inset-0 bg-navy/75 opacity-0 pointer-events-none"></div>
+    </div>
+
+    <!-- Art-Directed Directional Tonal Scrim for Editorial Readability -->
+    <div
+      class="absolute inset-0 pointer-events-none"
+      style="background: linear-gradient(96deg, rgba(13, 23, 38, 0.86) 0%, rgba(13, 23, 38, 0.66) 34%, rgba(13, 23, 38, 0.24) 64%, rgba(13, 23, 38, 0.06) 100%);"
+    ></div>
+    <div class="absolute inset-0 pointer-events-none bg-gradient-to-t from-navy/60 via-navy/10 to-navy/40"></div>
+
+    <!-- Left-Aligned Editorial Composition -->
+    <div id="heroContent" class="relative z-10 w-full min-w-0 max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-8 xl:px-12 pt-28 pb-14 sm:pt-32 sm:pb-16 lg:pt-28 lg:pb-20">
+      <div class="max-w-[640px]">
+        <h1 id="heroTitle" class="font-serif font-normal text-[38px] sm:text-[56px] lg:text-[66px] xl:text-[74px] leading-[1.04] tracking-[-0.02em] text-ivory mb-5 sm:mb-6">
+          Come with a vision,<br>
+          Accomplishment is our Mission
+        </h1>
+
+        <p id="heroDesc" class="text-[15px] sm:text-[16.5px] leading-[1.72] text-ivory/85 max-w-[430px] mb-9 sm:mb-10 font-normal">
+          Consultancy, architecture, interiors and procurement — brought together under one vision.
+        </p>
+
+        <div id="heroCtas" class="flex flex-wrap items-center gap-3.5 sm:gap-4">
+          <a href="#services" class="cta-arrow inline-flex items-center justify-center gap-3 bg-orange hover:bg-orange-dark text-white text-[12px] font-semibold uppercase tracking-[0.1em] px-6 py-4 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">
+            <span>Explore Our Services</span>
+            <svg class="i text-base" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="#contact" class="inline-flex items-center gap-2.5 border border-ivory/40 bg-navy/30 hover:bg-navy/55 hover:border-orange text-[12px] font-semibold uppercase tracking-[0.1em] text-ivory px-5 py-4 hover:text-[#ffd8c7] transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">
+            <span>Talk to Our Team</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Subtle Architectural Plate Caption -->
+    <div id="heroCaption" class="hidden lg:block absolute bottom-6 right-8 xl:right-12 z-10 text-right pointer-events-none">
+      <span class="text-[11.5px] tracking-[0.06em] text-ivory/70">Coastal Hospitality &amp; Resort Advisory &mdash; Odisha</span>
+    </div>
+
+    <!-- Subtle Scroll Cue -->
+    <div id="heroScrollCue" aria-hidden="true" class="hidden lg:flex flex-col items-center gap-2 absolute bottom-6 left-1/2 -translate-x-1/2 z-10 pointer-events-none">
+      <span class="text-[10px] uppercase tracking-[0.2em] text-ivory/55">Scroll</span>
+      <span class="w-px h-7 bg-ivory/50 hero-scroll-line block"></span>
+    </div>
+  </section>
+
+  <!-- Core Services: Editorial Monograph Sequence -->
+  <section id="services" class="py-20 sm:py-28 lg:py-32">
+    <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-8 xl:px-12">
+      <!-- Editorial Section Header -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-end pb-10 sm:pb-12 mb-16 sm:mb-20 border-b border-ink/12">
+        <div class="lg:col-span-7">
+          <span class="block text-[12px] font-medium uppercase tracking-[0.14em] text-orange-dark mb-3.5">Our Core Services</span>
+          <h2 class="font-serif font-normal text-4xl sm:text-5xl lg:text-[54px] leading-[1.06] tracking-[-0.02em] text-ink">
+            Four Disciplines. One Vision.
+          </h2>
+        </div>
+        <div class="lg:col-span-5 lg:pb-1">
+          <p class="text-[15px] sm:text-[16px] leading-[1.72] text-muted max-w-[440px]">
+            From feasibility and architectural planning to bespoke interiors and authentic Odisha craft procurement, we steward every phase with clarity.
+          </p>
+        </div>
+      </div>
+
+      <!-- 01: Lead Feature Spread (Horizontal 7 / 5) -->
+      <article id="tourism" class="group grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 xl:gap-16 items-center pb-20 lg:pb-28">
+        <div class="lg:col-span-7 overflow-hidden bg-sand">
+          <img loading="lazy" src="Sunlit Stone Temple and Gardens.png" alt="Historic Odisha stone temple architecture" class="w-full aspect-[16/10] object-cover block transition-transform duration-700 group-hover:scale-[1.02]">
+        </div>
+        <div class="lg:col-span-5 flex flex-col justify-center">
+          <span class="font-serif italic text-[17px] text-stone mb-2.5 block">Destination Advisory &amp; Eco-Retreats</span>
+          <h3 class="font-serif font-medium text-3xl sm:text-[38px] leading-[1.1] text-ink mb-4">Tourism &amp; Hospitality Services</h3>
+          <p class="text-[15px] sm:text-[16px] leading-[1.74] text-muted mb-7 max-w-[440px]">
+            Explore Odisha's rich heritage and hospitality opportunities with end-to-end project advisory, resort positioning, and guest experience planning.
+          </p>
+          <a href="#contact" data-service="Tourism &amp; Hospitality" class="service-cta inline-flex items-center gap-3 text-[12px] font-semibold uppercase tracking-[0.12em] text-ink hover:text-orange-dark transition-colors w-fit border-b border-ink/25 hover:border-orange-dark pb-1">
+            <span>Discover More</span>
+            <svg class="i text-sm transition-transform duration-200 group-hover:translate-x-1" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- 02 & 03: Asymmetrical Offset Diptych -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 lg:gap-12 xl:gap-16 pb-20 lg:pb-28">
+        <!-- 02: Wide Architectural Plate -->
+        <article id="architecture" class="lg:col-span-7 group flex flex-col">
+          <div id="archMediaBox" class="relative overflow-hidden bg-sand mb-7">
+            <img id="archPhoto" loading="lazy" src="Modern Glass Office at Golden Hour.png" alt="Contemporary architecture and civil construction" class="w-full aspect-[4/3] object-cover block transition-transform duration-700 group-hover:scale-[1.02]">
+            <!-- Experience 02: Blueprint Drafting Veil & Custom Technical Linework -->
+            <div id="archBlueprintVeil" aria-hidden="true" class="blueprint-layer pointer-events-none absolute inset-0 bg-ivory/90 z-10"></div>
+            <svg id="archBlueprintSvg" aria-hidden="true" viewBox="0 0 1000 750" preserveAspectRatio="xMidYMid slice" class="blueprint-layer pointer-events-none absolute inset-0 w-full h-full z-20 text-ink">
+              <!-- Layer A: Construction Grid & Horizon Datums -->
+              <g id="archGrid" fill="none" stroke="currentColor" stroke-width="0.8" stroke-dasharray="4 4" opacity="0.32">
+                <line x1="372" y1="18" x2="372" y2="690"/>
+                <line x1="552" y1="40" x2="552" y2="660"/>
+                <line x1="40" y1="608" x2="960" y2="608"/>
+                <line x1="152" y1="175" x2="152" y2="570"/>
+                <line x1="12" y1="262" x2="220" y2="205"/>
+              </g>
+              <!-- Layer B: Primary Structural Outlines -->
+              <g id="archStructure" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="square" stroke-linejoin="miter" opacity="0.82">
+                <path d="M185 304 L372 44 L511 118 L511 595 L372 608 L185 572 Z"/>
+                <path d="M372 44 L372 608"/>
+                <path d="M511 98 L552 74 L946 346 L946 575 L511 595"/>
+                <path d="M552 74 L552 593"/>
+                <path d="M568 186 L946 408"/>
+                <path d="M568 258 L946 444"/>
+                <path d="M568 318 L946 492"/>
+                <path d="M568 386 L946 524"/>
+                <path d="M185 572 L372 608 L946 575"/>
+              </g>
+              <!-- Layer C: Curtain-Wall Mullions, Louvers & Structural Frame -->
+              <g id="archDetails" fill="none" stroke="#d94e14" stroke-width="0.95" stroke-linecap="square" opacity="0.72">
+                <path d="M425 142 L511 174 L511 476 L425 462 Z"/>
+                <line x1="452" y1="152" x2="452" y2="466"/>
+                <line x1="478" y1="162" x2="478" y2="471"/>
+                <line x1="496" y1="168" x2="496" y2="474"/>
+                <line x1="425" y1="215" x2="511" y2="236"/>
+                <line x1="425" y1="286" x2="511" y2="300"/>
+                <line x1="425" y1="362" x2="511" y2="372"/>
+                <path d="M242 260 L345 162 L345 292 L242 355 Z"/>
+                <path d="M242 385 L345 322 L345 440 L242 478 Z"/>
+                <line x1="528" y1="112" x2="528" y2="472"/>
+                <line x1="540" y1="104" x2="540" y2="470"/>
+                <line x1="752" y1="296" x2="752" y2="424"/>
+                <line x1="766" y1="305" x2="766" y2="428"/>
+                <line x1="780" y1="314" x2="780" y2="432"/>
+                <path d="M18 408 L172 356 M18 468 L172 428 M18 525 L172 500"/>
+                <line x1="58" y1="378" x2="58" y2="565"/>
+                <line x1="108" y1="358" x2="108" y2="565"/>
+              </g>
+            </svg>
+          </div>
+          <div class="max-w-[520px]">
+            <span class="block text-[12px] font-medium tracking-[0.06em] text-stone mb-2">Master Planning &amp; Civil Execution</span>
+            <h3 class="font-serif font-medium text-3xl sm:text-[34px] leading-[1.12] text-ink mb-3">Architecture and Civil Construction Assistance</h3>
+            <p class="text-[15px] sm:text-[16px] leading-[1.72] text-muted mb-6">
+              From concept to completion, with expertise across structural engineering, commercial developments, and climate-responsive design.
+            </p>
+            <a href="#contact" data-service="Architecture &amp; Civil" class="service-cta inline-flex items-center gap-3 text-[12px] font-semibold uppercase tracking-[0.12em] text-ink hover:text-orange-dark transition-colors w-fit border-b border-ink/25 hover:border-orange-dark pb-1">
+              <span>Discover More</span>
+              <svg class="i text-sm transition-transform duration-200 group-hover:translate-x-1" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- 03: Offset Square Interior Plate -->
+        <article id="interior" class="lg:col-span-5 lg:mt-20 group flex flex-col">
+          <div id="interiorMediaBox" class="relative overflow-hidden bg-sand mb-7">
+            <img id="interiorPhoto" loading="lazy" src="Modern Luxury Living Room with Golden Halo Chandelier.png" alt="Luxury interior design" class="w-full aspect-square object-cover block transition-transform duration-700 group-hover:scale-[1.02]">
+            <!-- Three.js Spatial Blueprint Veil & WebGL 3D Wireframe Canvas -->
+            <div id="interiorBlueprintVeil" aria-hidden="true" class="blueprint-layer pointer-events-none absolute inset-0 bg-ivory/90 z-10"></div>
+            <canvas id="interiorThreeCanvas" aria-hidden="true" class="blueprint-layer pointer-events-none absolute inset-0 w-full h-full z-20"></canvas>
+            <!-- Experience 03: Match-Cut Concentric Halo Reticle (echoes Konark Wheel geometry) -->
+            <svg id="interiorHaloReticle" aria-hidden="true" viewBox="0 0 400 400" class="match-cut-layer pointer-events-none absolute inset-0 w-full h-full z-30 opacity-0">
+              <g transform="translate(208 82)" fill="none" stroke="#ff6b35">
+                <ellipse cx="0" cy="0" rx="68" ry="22" stroke-width="0.9" opacity="0.75"/>
+                <ellipse cx="0" cy="14" rx="50" ry="15" stroke-width="0.75" opacity="0.55"/>
+                <circle cx="0" cy="4" r="92" stroke-width="0.65" stroke-dasharray="3 5" opacity="0.45"/>
+              </g>
+            </svg>
+          </div>
+          <span class="block text-[12px] font-medium tracking-[0.06em] text-stone mb-2">Hospitality Suites &amp; Workspaces</span>
+          <h3 class="font-serif font-medium text-3xl sm:text-[34px] leading-[1.12] text-ink mb-3">Interior Designs Assistance</h3>
+          <p class="text-[15px] sm:text-[16px] leading-[1.72] text-muted mb-6 max-w-[440px]">
+            Elegant spaces for modern living and working — balancing natural stone, warm timber, bespoke lighting, and functional spatial flow.
+          </p>
+          <a href="#contact" data-service="Interior Design" class="service-cta inline-flex items-center gap-3 text-[12px] font-semibold uppercase tracking-[0.12em] text-ink hover:text-orange-dark transition-colors w-fit border-b border-ink/25 hover:border-orange-dark pb-1">
+            <span>Discover More</span>
+            <svg class="i text-sm transition-transform duration-200 group-hover:translate-x-1" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </article>
+      </div>
+
+      <!-- 04: Curatorial Merchandise Showcase (Reversed Editorial Spread) -->
+      <article id="souvenirs" class="group pt-4 lg:pt-6 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 xl:gap-16 items-center">
+        <div class="lg:col-span-5 order-2 lg:order-1">
+          <span class="font-serif italic text-[17px] text-stone mb-2.5 block">Artisan Sourcing &amp; Retail</span>
+          <h3 class="font-serif font-medium text-3xl sm:text-[38px] leading-[1.1] text-ink mb-4">Souvenirs &amp; Merchandise Procurement</h3>
+          <p class="text-[15px] sm:text-[16px] leading-[1.74] text-muted mb-7 max-w-[440px]">
+            Authentic products, curated with care — connecting institutions, hotels, and collectors with master artisans across Odisha.
+          </p>
+          <div class="flex flex-wrap items-center gap-5">
+            <a href="souvenirs.html" class="inline-flex items-center gap-3 text-[12px] font-semibold uppercase tracking-[0.12em] text-ink hover:text-orange-dark transition-colors border-b border-ink/25 hover:border-orange-dark pb-1">
+              <span>Discover More</span>
+              <svg class="i text-sm transition-transform duration-200 group-hover:translate-x-1" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <button type="button" id="addSampleBtn" class="text-[12px] font-medium tracking-[0.04em] text-ink hover:bg-navy hover:text-white border border-ink/25 px-4 py-2.5 transition-colors cursor-pointer bg-cream focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-dark">
+              + Add Catalog Request
+            </button>
+          </div>
+        </div>
+        <div id="souvenirsMediaBox" class="relative lg:col-span-7 order-1 lg:order-2 overflow-hidden bg-sand">
+          <img loading="lazy" src="images/souvenirs/souvenirs-gifts.jpg" alt="Odisha Merchandise, Art & Handicrafts, Souvenirs, and Premium Gift Collections" class="w-full aspect-[16/10] object-cover block transition-transform duration-700 group-hover:scale-[1.02]">
+          <!-- Experience 03: Carved-Texture Architectural Registration Hairline -->
+          <svg id="souvenirsCarveMotif" aria-hidden="true" viewBox="0 0 800 500" preserveAspectRatio="none" class="match-cut-layer pointer-events-none absolute inset-0 w-full h-full z-10 opacity-0 text-ivory">
+            <rect x="20" y="20" width="760" height="460" fill="none" stroke="currentColor" stroke-width="0.75" opacity="0.55"/>
+            <path d="M20 48 H48 M752 48 H780 M20 452 H48 M752 452 H780" fill="none" stroke="#ff6b35" stroke-width="1" opacity="0.75"/>
+          </svg>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Odisha Investment Dossier: Warm Editorial Architecture Split -->
+  <section id="odishaDossier" class="relative overflow-hidden py-20 sm:py-28 lg:py-32 bg-cream text-ink border-t border-ink/10">
+    <!-- Subtle Konark Sun Wheel Architectural Watermark -->
+    <svg aria-hidden="true" viewBox="0 0 240 240" class="pointer-events-none absolute -top-24 -right-24 w-[420px] h-[420px] text-ink opacity-[0.04]">
+      <circle cx="120" cy="120" r="108" fill="none" stroke="currentColor" stroke-width="0.9"/>
+      <circle cx="120" cy="120" r="88" fill="none" stroke="currentColor" stroke-width="0.7"/>
+      <circle cx="120" cy="120" r="24" fill="none" stroke="currentColor" stroke-width="0.9"/>
+      <circle cx="120" cy="120" r="7" fill="none" stroke="currentColor" stroke-width="0.9"/>
+      <g stroke="currentColor" stroke-width="0.65">
+        <line x1="120" y1="12" x2="120" y2="228"/>
+        <line x1="12" y1="120" x2="228" y2="120"/>
+        <line x1="43.6" y1="43.6" x2="196.4" y2="196.4"/>
+        <line x1="196.4" y1="43.6" x2="43.6" y2="196.4"/>
+        <line x1="78.7" y1="20.2" x2="161.3" y2="219.8"/>
+        <line x1="161.3" y1="20.2" x2="78.7" y2="219.8"/>
+        <line x1="20.2" y1="78.7" x2="219.8" y2="161.3"/>
+        <line x1="20.2" y1="161.3" x2="219.8" y2="78.7"/>
+      </g>
+    </svg>
+
+    <div class="relative z-10 max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-8 xl:px-12 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-stretch">
+      <!-- Left Heritage Architecture Plate -->
+      <div id="odishaMedia" class="lg:col-span-5 relative min-h-[380px] sm:min-h-[460px] lg:min-h-[620px] overflow-hidden bg-navy border border-ink/12 shadow-editorial">
+        <img id="odishaImg" loading="lazy" src="extra images/Konark Sun Temple at Golden Hour.png" alt="Konark Sun Temple stone architecture at golden hour" class="w-full h-full object-cover object-center block">
+        <!-- Experience 03: Konark Carved-Stone Radial Match-Cut Reticle -->
+        <svg id="odishaCarveReticle" aria-hidden="true" viewBox="0 0 400 400" class="match-cut-layer pointer-events-none absolute inset-0 w-full h-full z-10 opacity-0 text-ivory">
+          <g transform="translate(200 200)" fill="none">
+            <circle r="118" stroke="currentColor" stroke-width="0.6" stroke-dasharray="2 6" opacity="0.45"/>
+            <circle r="86" stroke="#ff6b35" stroke-width="0.85" opacity="0.6"/>
+            <circle r="44" stroke="currentColor" stroke-width="0.6" opacity="0.4"/>
+          </g>
+        </svg>
+        <div class="absolute inset-0 bg-gradient-to-t from-navy/85 via-navy/15 to-transparent"></div>
+        <div id="odishaBadge" class="absolute bottom-5 left-5 right-5 sm:bottom-7 sm:left-7 sm:right-7 flex items-end justify-between gap-4">
+          <div>
+            <span class="font-mono text-[10px] uppercase tracking-[0.16em] text-[#ffd8c7] block mb-1">Architectural Heritage</span>
+            <span class="font-serif italic text-lg text-white">Kalinga Stone Craft &bull; Konark</span>
+          </div>
+          <span class="font-mono text-[10.5px] uppercase tracking-[0.14em] text-ivory/80 border border-white/25 px-2.5 py-1 bg-navy/45 backdrop-blur-sm">20.88&deg;N</span>
+        </div>
+      </div>
+
+      <!-- Right Editorial Investment Dossier -->
+      <div id="odishaPanel" class="lg:col-span-7 flex flex-col justify-between gap-10">
+        <!-- Intro & Key Horizon Metrics -->
+        <div>
+          <span class="block text-[12px] font-medium uppercase tracking-[0.14em] text-orange-dark mb-3">Investment Opportunities in</span>
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-6 pb-7 mb-7 border-b border-ink/12">
+            <div>
+              <h2 class="font-serif font-medium text-6xl sm:text-7xl lg:text-[84px] leading-[0.9] tracking-[-0.02em] text-ink">
+                Odisha
+              </h2>
+              <p class="font-serif italic text-[18px] text-stone mt-2">
+                Tourism &bull; Hospitality &bull; Infrastructure
+              </p>
+            </div>
+
+            <!-- Key Figures -->
+            <div class="flex items-center gap-6 sm:gap-7 pt-2 sm:pt-0">
+              <div>
+                <span class="block font-serif text-2xl sm:text-3xl font-semibold text-ink leading-none">480<span class="text-orange-dark text-lg ml-0.5">km</span></span>
+                <span class="block font-mono text-[10px] uppercase tracking-[0.12em] text-stone mt-1">Coastline</span>
+              </div>
+              <div class="w-px h-8 bg-ink/15"></div>
+              <div>
+                <span class="block font-serif text-2xl sm:text-3xl font-semibold text-ink leading-none">30</span>
+                <span class="block font-mono text-[10px] uppercase tracking-[0.12em] text-stone mt-1">Districts</span>
+              </div>
+              <div class="w-px h-8 bg-ink/15"></div>
+              <div>
+                <span class="block font-serif text-2xl sm:text-3xl font-semibold text-ink leading-none">04</span>
+                <span class="block font-mono text-[10px] uppercase tracking-[0.12em] text-stone mt-1">Core Pillars</span>
+              </div>
+            </div>
+          </div>
+
+          <p class="text-[15.5px] sm:text-[16.5px] leading-[1.74] text-muted max-w-[560px] mb-8">
+            Be a part of Odisha’s growth story with our expert consultancy and support — from coastal eco-tourism corridors and port-led industrial zones to urban commercial landmarks.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-4">
+            <a href="#contact" data-service="Tourism &amp; Hospitality" class="service-cta inline-flex items-center justify-center gap-3 bg-navy text-white hover:bg-orange-dark text-[12px] font-semibold uppercase tracking-[0.1em] px-6 py-4 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-dark">
+              <span>Explore Investment Advisory</span>
+              <svg class="i text-base" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="#odishaMapSection" class="inline-flex items-center gap-2 text-[12px] font-semibold uppercase tracking-[0.1em] text-ink hover:text-orange-dark border-b border-ink/25 hover:border-orange-dark pb-1 transition-colors">
+              <span>View 30-District Atlas</span>
+              <svg class="i text-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Architectural Investment Pillar Cards -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div class="bg-ivory border border-ink/12 border-t-2 border-t-navy hover:border-t-orange-dark p-5 transition-colors">
+            <span class="text-[11px] font-semibold uppercase tracking-[0.14em] text-orange-dark block mb-2">Circuits</span>
+            <h3 class="font-serif text-xl font-medium text-ink leading-snug mb-2">Coastal &amp; Heritage</h3>
+            <p class="text-[13px] text-muted leading-relaxed">Strategic site evaluation and hospitality planning along Puri, Konark, Chilika, and eco-destinations.</p>
+          </div>
+          <div class="bg-ivory border border-ink/12 border-t-2 border-t-navy hover:border-t-orange-dark p-5 transition-colors">
+            <span class="text-[11px] font-semibold uppercase tracking-[0.14em] text-orange-dark block mb-2">Execution</span>
+            <h3 class="font-serif text-xl font-medium text-ink leading-snug mb-2">Turnkey Readiness</h3>
+            <p class="text-[13px] text-muted leading-relaxed">Integrated architectural design, civil engineering coordination, and regulatory feasibility under one roof.</p>
+          </div>
+          <div class="bg-ivory border border-ink/12 border-t-2 border-t-navy hover:border-t-orange-dark p-5 transition-colors">
+            <span class="text-[11px] font-semibold uppercase tracking-[0.14em] text-orange-dark block mb-2">Sourcing</span>
+            <h3 class="font-serif text-xl font-medium text-ink leading-snug mb-2">Craft &amp; Supply Chains</h3>
+            <p class="text-[13px] text-muted leading-relaxed">Direct procurement networks connecting modern developments with authentic Odia artistry and materials.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive 30-District Odisha Growth & Heritage Atlas -->
+  <section id="odishaMapSection" class="relative overflow-hidden py-20 sm:py-28 lg:py-32 bg-[#08101c] text-white border-t border-white/10">
+    <!-- Atmospheric Odisha Atlas Backdrop + Edge Blend -->
+    <div class="pointer-events-none absolute inset-0 z-0">
+      <img src="Odisha Atlas Midnight Backdrop.jpg" alt="" aria-hidden="true" class="w-full h-full object-cover opacity-90">
+      <div class="absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-[#08101c] to-transparent"></div>
+      <div class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#08101c] to-transparent"></div>
+    </div>
+
+    <div class="relative z-10 max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-8 xl:px-12">
+      <!-- Header & Corridor Filters -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10 lg:mb-14 pb-8 border-b border-white/12">
+        <div class="max-w-2xl">
+          <span class="block text-[12px] font-medium uppercase tracking-[0.14em] text-orange mb-3">30 Districts &middot; Interactive Atlas</span>
+          <h2 class="font-serif font-medium text-3xl sm:text-4xl lg:text-[46px] leading-[1.08] tracking-[-0.02em] text-white mb-3.5">
+            Explore Odisha’s Growth &amp; Heritage Corridors
+          </h2>
+          <p class="text-[15px] sm:text-[16px] leading-[1.7] text-slate-300">
+            Hover or tap any of the 30 districts to uncover investment opportunities, industrial corridors, and signature tourism destinations.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-2" role="group" aria-label="Filter Odisha districts by corridor">
+          <button type="button" data-atlas-filter="all" class="px-3.5 py-2 text-[11.5px] font-medium uppercase tracking-[0.08em] border border-orange bg-orange text-white transition-colors cursor-pointer">
+            All 30 Districts
+          </button>
+          <button type="button" data-atlas-filter="industrial" class="px-3.5 py-2 text-[11.5px] font-medium uppercase tracking-[0.08em] border border-white/15 bg-white/5 text-slate-200 hover:border-orange/70 transition-colors cursor-pointer">
+            Industrial &amp; Port
+          </button>
+          <button type="button" data-atlas-filter="mineral" class="px-3.5 py-2 text-[11.5px] font-medium uppercase tracking-[0.08em] border border-white/15 bg-white/5 text-slate-200 hover:border-orange/70 transition-colors cursor-pointer">
+            Mineral &amp; Power
+          </button>
+          <button type="button" data-atlas-filter="tourism" class="px-3.5 py-2 text-[11.5px] font-medium uppercase tracking-[0.08em] border border-white/15 bg-white/5 text-slate-200 hover:border-orange/70 transition-colors cursor-pointer">
+            Tourism &amp; Craft
+          </button>
+        </div>
+      </div>
+
+      <!-- Map + Live Dossier Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        <!-- Floating Borderless Map Stage -->
+        <div id="odishaMapStage" class="lg:col-span-7 relative py-2 sm:py-4">
+          <div class="flex items-center justify-between text-[10.5px] font-mono uppercase tracking-[0.14em] text-slate-400 mb-3 gap-2">
+            <span>17&deg;49'N &ndash; 22&deg;34'N &middot; 81&deg;27'E &ndash; 87&deg;29'E</span>
+            <div class="flex items-center gap-3">
+              <span class="hidden sm:inline text-slate-400">Hover a district for live intelligence</span>
+              <button id="odishaReplayBtn" type="button" class="text-orange hover:text-white transition-colors cursor-pointer bg-transparent border-0 p-0 font-mono text-[10.5px] uppercase tracking-[0.12em]">
+                &#x21bb; Replay
+              </button>
+            </div>
+          </div>
+
+          <svg id="odishaAtlasSvg" viewBox="0 0 760 700" class="w-full h-auto max-h-[560px] select-none overflow-visible drop-shadow-[0_24px_48px_rgba(0,0,0,0.45)]" role="img" aria-label="Interactive map of Odisha's 30 districts"></svg>
+
+          <!-- Architectural Leader Line Overlay -->
+          <svg id="odishaLeaderSvg" class="pointer-events-none absolute inset-0 w-full h-full z-20" aria-hidden="true"></svg>
+
+          <!-- Floating Hover Tooltip -->
+          <div id="odishaMapTooltip" role="tooltip" class="pointer-events-none opacity-0 scale-95 transition-all duration-150 absolute top-0 left-0 z-30 w-[260px] sm:w-[295px] bg-[#0b1524]/95 backdrop-blur-md text-white p-4 border border-orange/50 shadow-editorial"></div>
+        </div>
+
+        <!-- Frosted-Glass Spotlight District Dossier Card -->
+        <div id="odishaDistrictCard" class="lg:col-span-5 bg-white/[0.04] backdrop-blur-md border border-white/12 border-t-2 border-t-orange p-6 sm:p-8 shadow-editorial"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose The S-ACE: Editorial Manifesto & Architectural Diptych -->
+  <section id="advantageSection" class="py-20 sm:py-28 lg:py-32 bg-cream">
+    <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-8 xl:px-12 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 xl:gap-16 items-start">
+      <!-- Left: Title & Art-Directed Architectural Composition -->
+      <div class="lg:col-span-5">
+        <span class="block text-[12px] font-medium uppercase tracking-[0.14em] text-orange-dark mb-3.5">Our Advantage</span>
+        <h2 class="font-serif font-medium text-4xl sm:text-[46px] leading-[1.08] tracking-[-0.02em] text-ink mb-5">
+          Why Choose The S-ACE?
+        </h2>
+        <p class="text-[15px] sm:text-[16px] leading-[1.72] text-muted mb-10 max-w-[420px]">
+          We pair regional insight across Odisha with disciplined execution, giving investors, institutions, and private clients a single accountable partner.
+        </p>
+
+        <!-- Art-Directed Architectural Diptych (No heavy shadows or floating card borders) -->
+        <div class="grid grid-cols-12 gap-4 items-end">
+          <div id="advantageImgPrimary" class="col-span-12 overflow-hidden bg-sand">
+            <img loading="lazy" src="Modern Glass Corporate Campus.png" alt="Modern glass corporate building" class="w-full aspect-[16/10] object-cover block">
+          </div>
+          <div id="advantageImgSecondary" class="col-span-7 col-start-6 -mt-12 sm:-mt-16 relative z-10 overflow-hidden bg-sand ring-1 ring-ink/10">
+            <img loading="lazy" src="extra images/Luxurious Modern Lobby with Floating Staircase.png" alt="Modern architectural lobby and interior" class="w-full aspect-[4/3] object-cover block">
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Editorial Manifesto Grid -->
+      <div id="advantageList" class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-x-10 gap-y-12 lg:pt-2">
+        <div class="border-t border-ink/20 pt-6">
+          <h3 class="font-serif font-medium text-[26px] sm:text-[28px] leading-[1.18] text-ink mb-3">Expert Consultancy &amp; Guidance</h3>
+          <p class="text-[15px] leading-[1.72] text-muted">Practical advisory grounded in local regulations, land dynamics, and market viability.</p>
+        </div>
+
+        <div class="border-t border-ink/20 pt-6">
+          <h3 class="font-serif font-medium text-[26px] sm:text-[28px] leading-[1.18] text-ink mb-3">Trusted by Clients Across Sectors</h3>
+          <p class="text-[15px] leading-[1.72] text-muted">Serving hospitality groups, commercial developers, and cultural retail partners.</p>
+        </div>
+
+        <div class="border-t border-ink/20 pt-6">
+          <h3 class="font-serif font-medium text-[26px] sm:text-[28px] leading-[1.18] text-ink mb-3">Premium Quality &amp; Excellence</h3>
+          <p class="text-[15px] leading-[1.72] text-muted">Uncompromising material standards across construction, interiors, and sourced goods.</p>
+        </div>
+
+        <div class="border-t border-ink/20 pt-6">
+          <h3 class="font-serif font-medium text-[26px] sm:text-[28px] leading-[1.18] text-ink mb-3">Dedicated Support Always</h3>
+          <p class="text-[15px] leading-[1.72] text-muted">Responsive, single-point coordination from initial brief through final handover.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio / Possibilities: Scroll-Controlled Cinematic Video Stage -->
+  <section id="portfolioSection" class="relative isolate overflow-hidden min-h-[540px] md:h-screen md:min-h-[640px] flex items-end bg-navy">
+    <!-- Fallback / Poster Layer -->
+    <div id="portfolioBg" class="absolute inset-0 -z-20 bg-cover bg-center bg-no-repeat" style="background-image: url('extra images/Tropical Luxury Villa at Dusk.png');"></div>
+
+    <!-- Scroll-Controlled 16:9 Architectural Film (Tablet & Desktop) -->
+    <video
+      id="portfolioVideo"
+      src="1795632488443114_gwr_video_mvp.mp4"
+      poster="extra images/Tropical Luxury Villa at Dusk.png"
+      preload="auto"
+      muted
+      playsinline
+      disablepictureinpicture
+      aria-hidden="true"
+      class="hidden md:block absolute inset-0 w-full h-full object-cover object-center opacity-0 transition-opacity duration-700 pointer-events-none"
+      style="z-index: -15;"
+    ></video>
+
+    <!-- Subtle Art-Directed Directional Gradient Scrim -->
+    <div
+      class="absolute inset-0 pointer-events-none"
+      style="z-index: -10; background: linear-gradient(to top, rgba(13, 23, 38, 0.86) 0%, rgba(13, 23, 38, 0.44) 42%, rgba(13, 23, 38, 0.1) 100%), linear-gradient(90deg, rgba(13, 23, 38, 0.56) 0%, rgba(13, 23, 38, 0.18) 55%, rgba(13, 23, 38, 0) 100%);"
+    ></div>
+
+    <!-- Experience 03: Optical Match Cut Bridge (Interior Halo -> Resort Horizon Reflection) -->
+    <div id="portfolioMatchCut" aria-hidden="true" class="match-cut-layer pointer-events-none absolute inset-0 z-10 flex items-center justify-center opacity-0">
+      <svg viewBox="0 0 800 450" class="w-full max-w-[760px] h-auto text-ivory/80" fill="none">
+        <ellipse id="matchCutHalo" cx="400" cy="215" rx="74" ry="26" stroke="#ff6b35" stroke-width="0.95" opacity="0.8"/>
+        <line id="matchCutHorizon" x1="220" y1="265" x2="580" y2="265" stroke="currentColor" stroke-width="0.75" opacity="0.45"/>
+      </svg>
+    </div>
+
+    <div class="relative z-10 w-full max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-8 xl:px-12 py-14 sm:py-20">
+      <div id="portfolioPanel" class="max-w-[540px] text-ivory">
+        <span class="block text-[12px] font-medium uppercase tracking-[0.14em] text-[#ffb08f] mb-3">Across the Region</span>
+        <h2 class="font-serif font-medium text-4xl sm:text-5xl lg:text-[52px] leading-[1.06] tracking-[-0.02em] mb-4 text-ivory">
+          Building possibilities<br>across Odisha
+        </h2>
+        <p class="text-[15px] sm:text-[16.5px] leading-[1.7] text-ivory/85 mb-8 max-w-[420px]">
+          From iconic projects to unforgettable experiences, we turn ideas into reality.
+        </p>
+        <a href="#contact" class="cta-arrow inline-flex items-center justify-center gap-3 bg-orange hover:bg-orange-dark text-white text-[12px] font-semibold uppercase tracking-[0.1em] px-6 py-4 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">
+          <span>Explore Our Portfolio</span>
+          <svg class="i text-base" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Restrained Film Progress Hairline (Tablet & Desktop) -->
+    <div aria-hidden="true" class="hidden md:block absolute bottom-0 left-0 right-0 h-[2px] bg-white/15 z-20 pointer-events-none">
+      <div id="portfolioVideoProgress" class="h-full w-full bg-orange origin-left scale-x-0"></div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" data-endpoint="" class="relative overflow-hidden py-20 sm:py-28 lg:py-32 bg-ivory">
+    <img src="Odisha Temple Complex Line Art.png" alt="" aria-hidden="true" class="pointer-events-none hidden md:block absolute left-0 bottom-0 w-[340px] lg:w-[420px] opacity-[0.07] mix-blend-multiply select-none">
+
+    <div class="relative z-10 max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-8 xl:px-12 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-12 xl:gap-16 items-start">
+      <!-- Left: Contact Details & Visual Preview -->
+      <div class="lg:col-span-5 order-2 lg:order-1">
+        <span class="block text-[12px] font-medium uppercase tracking-[0.14em] text-orange-dark mb-3">Contact Us</span>
+        <h2 class="font-serif font-medium text-3xl sm:text-4xl lg:text-[44px] leading-[1.08] tracking-[-0.02em] text-ink mb-4">
+          Let’s Build Something Extraordinary Together
+        </h2>
+        <p class="text-[15px] sm:text-[16px] leading-[1.72] text-muted mb-8">
+          Tell us about your project in your own words. Our team reviews every enquiry personally and responds promptly.
+        </p>
+
+        <!-- Dynamic Contextual Discipline Plate -->
+        <div id="enqContextCard" class="hidden sm:block mb-8 bg-cream/65 border border-ink/10 overflow-hidden transition-all duration-300">
+          <div class="relative h-44 overflow-hidden bg-sand">
+            <img id="enqContextImg" src="Sunlit Stone Temple and Gardens.png" alt="The S-ACE Odisha consultancy" class="w-full h-full object-cover transition-opacity duration-300">
+            <div class="absolute inset-0 bg-gradient-to-t from-navy/85 via-navy/30 to-transparent"></div>
+            <div class="absolute bottom-3.5 left-4 right-4">
+              <span id="enqContextTag" class="block text-[11px] font-medium uppercase tracking-[0.12em] text-[#ffd8c7] mb-1">Project Advisory</span>
+              <span id="enqContextTitle" class="font-serif text-lg font-medium text-white leading-snug block">Tailored Advisory Across Odisha</span>
+            </div>
+          </div>
+          <p id="enqContextCopy" class="px-5 py-4 text-[13.5px] text-muted leading-relaxed">
+            Whether you are planning a coastal retreat, commercial landmark, bespoke interior, or artisan sourcing, we adapt to your scope.
+          </p>
+        </div>
+
+        <div class="divide-y divide-ink/10 border-t border-b border-ink/10">
+          <a href="tel:+918079970799" class="flex items-center justify-between py-4 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-dark">
+            <div>
+              <span class="block text-[11.5px] font-medium uppercase tracking-[0.1em] text-stone">Call Direct</span>
+              <span class="text-[14px] font-semibold text-ink group-hover:text-orange-dark transition-colors font-mono">+91 80799 70799, +91 80799 60799</span>
+            </div>
+            <svg class="i text-base text-muted group-hover:text-orange-dark transition-colors" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+
+          <a href="mailto:info@thee-aceconsultancysolutions.com" class="flex items-center justify-between py-4 group gap-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-dark">
+            <div class="min-w-0">
+              <span class="block text-[11.5px] font-medium uppercase tracking-[0.1em] text-stone">Email</span>
+              <span class="text-[14px] font-semibold text-ink group-hover:text-orange-dark transition-colors break-all">info@thee-aceconsultancysolutions.com</span>
+            </div>
+            <svg class="i text-base text-muted group-hover:text-orange-dark transition-colors shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+
+          <a href="https://wa.me/918079970799" target="_blank" rel="noopener" class="flex items-center justify-between py-4 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-dark">
+            <div>
+              <span class="block text-[11.5px] font-medium uppercase tracking-[0.1em] text-stone">WhatsApp</span>
+              <span class="text-[14px] font-semibold text-ink group-hover:text-[#169c53] transition-colors">Message us on WhatsApp</span>
+            </div>
+            <svg class="i text-base text-muted group-hover:text-[#169c53] transition-colors" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right: Conversational Project Brief -->
+      <div class="lg:col-span-7 order-1 lg:order-2 bg-[#fdfbf7] border border-ink/12 border-t-2 border-t-navy shadow-subtle">
+        <div class="px-6 sm:px-10 lg:px-12 pt-6 sm:pt-8 pb-4 border-b border-ink/10 flex flex-wrap items-center justify-between gap-3">
+          <div class="flex items-center gap-3">
+            <span class="font-mono text-[10.5px] font-medium uppercase tracking-[0.18em] text-stone">Project Enquiry</span>
+            <span id="enqCatalogBadge" class="hidden text-[11px] font-medium bg-orange/12 text-orange-dark px-2.5 py-0.5"></span>
+          </div>
+          <button id="enqResetBtn" type="button" class="hidden text-[11.5px] font-medium text-muted hover:text-ink transition-colors cursor-pointer bg-transparent border-0 py-1 px-1">
+            Reset
+          </button>
+        </div>
+
+        <!-- Interactive Letter Stage -->
+        <form id="inquiryForm" novalidate class="p-6 sm:p-10 lg:p-12">
+          <div id="enqLiveRegion" class="sr-only" aria-live="polite"></div>
+
+          <!-- Letter Content Container (rendered by JS) -->
+          <div id="enqStage"></div>
+
+          <!-- Gentle Inline Notice -->
+          <div id="enqError" role="alert" class="hidden mt-5 text-[13px] font-medium text-[#9a3412] bg-orange/10 border-l-2 border-orange-dark px-4 py-3"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Footer -->
+<footer id="siteFooter" class="relative overflow-hidden bg-navy text-slate-50 pt-16 sm:pt-20 border-t border-white/10">
+  <!-- Full-width Minimalist Tropical Palm Beach Footer Silhouette -->
+  <div id="footerSilhouette" class="pointer-events-none absolute inset-0 z-0 opacity-[0.38] bg-bottom bg-no-repeat bg-[length:100%_auto]" style="background-image: url('Minimalist Tropical Palm Beach Footer.png');"></div>
+
+  <div class="relative z-10 max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-8 xl:px-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-12 pb-16">
+    <div class="lg:col-span-5">
+      <a href="#home" aria-label="The S-ACE home" class="inline-block bg-ivory px-4 py-2.5 mb-6 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange">
+        <img src="Modern Orange-Blue Skyline Logo.png" alt="The S-ACE Consultancy &amp; Services &amp; Trading" class="h-10 sm:h-11 w-auto object-contain block">
+      </a>
+      <p class="font-serif italic text-[22px] leading-snug text-[#f5e9dc] max-w-[320px]">
+        “Come with a vision,<br>Accomplishment is our Mission”
+      </p>
+    </div>
+
+    <div class="lg:col-span-3">
+      <h4 class="text-[12px] font-medium uppercase tracking-[0.14em] text-slate-400 mb-5">Quick Navigation</h4>
+      <div class="grid gap-3 text-[14px] text-slate-300">
+        <a href="#home" class="hover:text-orange transition-colors w-fit py-0.5">Home</a>
+        <a href="#tourism" class="hover:text-orange transition-colors w-fit py-0.5">Tourism &amp; Hospitality</a>
+        <a href="#architecture" class="hover:text-orange transition-colors w-fit py-0.5">Architecture &amp; Civil</a>
+        <a href="#interior" class="hover:text-orange transition-colors w-fit py-0.5">Interior Design</a>
+        <a href="#souvenirs" class="hover:text-orange transition-colors w-fit py-0.5">Souvenirs &amp; Shop</a>
+        <a href="#contact" class="hover:text-orange transition-colors w-fit py-0.5">Contact Us</a>
+      </div>
+    </div>
+
+    <div class="lg:col-span-4">
+      <h4 class="text-[12px] font-medium uppercase tracking-[0.14em] text-slate-400 mb-5">Connect With Us</h4>
+      <p class="flex items-start gap-2.5 text-[14px] text-slate-300 mb-3.5 leading-relaxed font-mono">
+        <svg class="i text-base mt-1 text-orange shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg>
+        <span>+91 80799 70799, +91 80799 60799</span>
+      </p>
+      <p class="flex items-start gap-2.5 text-[14px] text-slate-300 mb-6 leading-relaxed break-all">
+        <svg class="i text-base mt-1 text-orange shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>
+        <span>info@thee-aceconsultancysolutions.com</span>
+      </p>
+      <div class="flex items-center gap-3">
+        <a href="https://wa.me/918079970799" target="_blank" rel="noopener" aria-label="WhatsApp" class="w-10 h-10 border border-white/20 grid place-items-center text-slate-200 hover:border-orange hover:text-orange transition-colors"><svg class="i text-[16px]" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 00-7.7 13.6L3 21l4.5-1.2A9 9 0 1012 3zM9 8c0 4 3 7 7 7l1-2-2-1-1 1c-1-.5-2-1.5-2.5-2.5l1-1-1-2z"/></svg></a>
+        <a href="#" aria-label="X" class="w-10 h-10 border border-white/20 grid place-items-center text-slate-200 hover:border-orange hover:text-orange transition-colors"><svg class="i text-[15px]" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20"/></svg></a>
+        <a href="#" aria-label="Instagram" class="w-10 h-10 border border-white/20 grid place-items-center text-slate-200 hover:border-orange hover:text-orange transition-colors"><svg class="i text-[16px]" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
+        <a href="#" aria-label="Facebook" class="w-10 h-10 border border-white/20 grid place-items-center text-slate-200 hover:border-orange hover:text-orange transition-colors"><svg class="i text-[16px]" viewBox="0 0 24 24" aria-hidden="true"><path class="f" d="M14 8h3V4h-3a4 4 0 00-4 4v2H7v4h3v7h4v-7h3l1-4h-4V8z"/></svg></a>
+        <a href="#" aria-label="YouTube" class="w-10 h-10 border border-white/20 grid place-items-center text-slate-200 hover:border-orange hover:text-orange transition-colors"><svg class="i text-[16px]" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path class="f" d="M10 9l5 3-5 3z"/></svg></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="relative z-10 max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-8 xl:px-12 pt-6 pb-20 sm:py-7 border-t border-white/12 text-[13px] text-slate-400 flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
+    <div>© <span id="year"></span> The S-ACE Consultancy &amp; Services &amp; Trading. All Rights Reserved.</div>
+    <div class="flex items-center gap-6">
+      <a href="#" class="hover:text-orange transition-colors py-1">Privacy Policy</a>
+      <a href="#" class="hover:text-orange transition-colors py-1">Terms &amp; Conditions</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating Utilities (Restrained WhatsApp + Back to Top) -->
+<div class="fixed bottom-4 right-4 sm:bottom-5 sm:right-5 z-40 flex flex-col items-end gap-2">
+  <button id="backTop" type="button" aria-label="Back to top" class="hidden w-10 h-10 bg-navy/95 hover:bg-orange-dark text-white shadow-editorial border border-white/15 cursor-pointer transition-colors place-items-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange">
+    <svg class="i text-base" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+  <a href="https://wa.me/918079970799" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" class="inline-flex items-center gap-2 bg-[#169c53] hover:bg-[#128044] text-white px-3.5 sm:px-4 py-2.5 shadow-subtle transition-colors duration-200 text-[12px] font-medium tracking-[0.04em] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">
+    <svg class="i text-base" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 00-7.7 13.6L3 21l4.5-1.2A9 9 0 1012 3zM9 8c0 4 3 7 7 7l1-2-2-1-1 1c-1-.5-2-1.5-2.5-2.5l1-1-1-2z"/></svg>
+    <span class="hidden sm:inline">WhatsApp</span>
+  </a>
+</div>
+
+<script>
+// Mobile menu drawer
+const menuToggle = document.getElementById('menuToggle');
+const mobileMenu = document.getElementById('mobileMenu');
+const menuIconOpen = document.getElementById('menuIconOpen');
+const menuIconClose = document.getElementById('menuIconClose');
+
+const darkSections = ['odishaMapSection', 'portfolioSection', 'siteFooter']
+  .map(id => document.getElementById(id))
+  .filter(Boolean);
+
+function syncHeaderState(drawerOpen = false) {
+  const siteHeaderEl = document.getElementById('siteHeader');
+  if (!siteHeaderEl) return;
+
+  if (drawerOpen) {
+    siteHeaderEl.setAttribute('data-header-theme', 'light');
+    return;
+  }
+
+  const heroEl = document.getElementById('heroSection');
+  if (heroEl) {
+    const heroRect = heroEl.getBoundingClientRect();
+    if (heroRect.bottom > 84 && window.scrollY < 40) {
+      siteHeaderEl.setAttribute('data-header-theme', 'transparent-dark');
+      return;
+    }
+    if (heroRect.bottom > 84) {
+      siteHeaderEl.setAttribute('data-header-theme', 'transparent-dark');
+      return;
+    }
+  }
+
+  const probeY = 48;
+  const isOverDark = darkSections.some(sec => {
+    const r = sec.getBoundingClientRect();
+    return r.top <= probeY && r.bottom >= probeY;
+  });
+
+  siteHeaderEl.setAttribute('data-header-theme', isOverDark ? 'dark' : 'light');
+}
+syncHeaderState(false);
+
+function toggleMobileMenu(forceClose = false) {
+  const shouldClose = forceClose ? true : !mobileMenu.classList.contains('hidden');
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const hasGsap = typeof gsap !== 'undefined' && !reduced;
+
+  menuIconOpen.classList.toggle('hidden', !shouldClose);
+  menuIconClose.classList.toggle('hidden', shouldClose);
+  menuToggle.setAttribute('aria-expanded', String(!shouldClose));
+  syncHeaderState(!shouldClose);
+
+  if (!hasGsap) {
+    mobileMenu.classList.toggle('hidden', shouldClose);
+    mobileMenu.classList.toggle('flex', !shouldClose);
+    return;
+  }
+
+  gsap.killTweensOf(mobileMenu);
+  const drawerItems = mobileMenu.querySelectorAll('a');
+  gsap.killTweensOf(drawerItems);
+
+  if (!shouldClose) {
+    mobileMenu.classList.remove('hidden');
+    mobileMenu.classList.add('flex');
+    gsap.fromTo(
+      mobileMenu,
+      { opacity: 0, y: -10 },
+      { opacity: 1, y: 0, duration: 0.3, ease: 'power3.out', clearProps: 'transform' }
+    );
+    gsap.fromTo(
+      drawerItems,
+      { opacity: 0, y: 8 },
+      { opacity: 1, y: 0, duration: 0.28, stagger: 0.035, ease: 'power2.out', clearProps: 'transform,opacity' }
+    );
+  } else if (!mobileMenu.classList.contains('hidden')) {
+    gsap.to(mobileMenu, {
+      opacity: 0,
+      y: -8,
+      duration: 0.2,
+      ease: 'power2.in',
+      onComplete: () => {
+        mobileMenu.classList.add('hidden');
+        mobileMenu.classList.remove('flex');
+        gsap.set(mobileMenu, { clearProps: 'opacity,transform' });
+      },
+    });
+  }
+}
+
+menuToggle.addEventListener('click', () => toggleMobileMenu());
+mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => toggleMobileMenu(true)));
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && !mobileMenu.classList.contains('hidden')) {
+    toggleMobileMenu(true);
+    menuToggle.focus();
+  }
+});
+
+// Active navigation scroll-spy
+const navLinks = [...document.querySelectorAll('#navLinks .nav-link')];
+const mobileNavLinks = [...document.querySelectorAll('#mobileMenu [data-mobile-nav]')];
+const trackedSections = ['home', 'tourism', 'architecture', 'interior', 'souvenirs', 'contact']
+  .map(id => document.getElementById(id))
+  .filter(Boolean);
+
+function setActiveNav(id) {
+  navLinks.forEach(link => {
+    const active = link.dataset.nav === id;
+    link.classList.toggle('text-ink', active);
+    link.classList.toggle('text-muted', !active);
+    link.classList.toggle('after:scale-x-100', active);
+    link.classList.toggle('after:scale-x-0', !active);
+  });
+  mobileNavLinks.forEach(link => {
+    const active = link.dataset.mobileNav === id;
+    link.classList.toggle('text-orange-dark', active);
+    link.classList.toggle('font-semibold', active);
+    link.classList.toggle('text-ink', !active);
+    link.classList.toggle('font-medium', !active);
+  });
+}
+
+if ('IntersectionObserver' in window) {
+  const navObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) setActiveNav(entry.target.id);
+    });
+  }, { rootMargin: '-25% 0px -60% 0px', threshold: 0 });
+  trackedSections.forEach(sec => navObserver.observe(sec));
+}
+
+// Year & Back to Top + Header elevation
+document.getElementById('year').textContent = new Date().getFullYear();
+const backTop = document.getElementById('backTop');
+const siteHeader = document.getElementById('siteHeader');
+
+window.addEventListener('scroll', () => {
+  const scrolled = window.scrollY;
+  const showBackTop = scrolled > 520;
+  backTop.classList.toggle('hidden', !showBackTop);
+  backTop.classList.toggle('grid', showBackTop);
+  const drawerOpen = !mobileMenu.classList.contains('hidden');
+  syncHeaderState(drawerOpen);
+}, { passive: true });
+
+backTop.addEventListener('click', () => {
+  if (window.__tsaceLenis) {
+    window.__tsaceLenis.scrollTo(0, { duration: 1.15 });
+  } else {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+});
+
+// Conversational Project Enquiry
+(function initStudioCorrespondence() {
+  const contactSection = document.getElementById('contact');
+  const form = document.getElementById('inquiryForm');
+  const stage = document.getElementById('enqStage');
+  const resetBtn = document.getElementById('enqResetBtn');
+  const catalogBadge = document.getElementById('enqCatalogBadge');
+  const errorEl = document.getElementById('enqError');
+  const liveRegion = document.getElementById('enqLiveRegion');
+
+  // Left-column contextual preview elements
+  const ctxImg = document.getElementById('enqContextImg');
+  const ctxTag = document.getElementById('enqContextTag');
+  const ctxTitle = document.getElementById('enqContextTitle');
+  const ctxCopy = document.getElementById('enqContextCopy');
+
+  const SERVICES = [
+    {
+      value: 'Tourism & Hospitality',
+      label: 'Tourism & Hospitality',
+      hint: 'Resorts, eco-retreats & destination advisory',
+      img: 'Sunlit Stone Temple and Gardens.png',
+      tag: '01 / Tourism & Hospitality',
+      title: 'Destination & Hospitality Advisory',
+      copy: 'From coastal eco-resorts along Puri & Chilika to heritage tourism circuits, we guide feasibility and guest experience.',
+      placeholder: 'e.g., Envisioning a 25-key eco-resort near Konark, seeking feasibility and concept advisory...',
+      subOptions: [
+        { value: 'a resort or eco-retreat', label: 'Resort or Eco-Retreat', hint: 'Boutique stays, coastal or forest retreats' },
+        { value: 'a heritage & coastal circuit', label: 'Heritage & Coastal Circuit', hint: 'Puri, Konark, Chilika destination planning' },
+        { value: 'hospitality feasibility & advisory', label: 'Hospitality Feasibility', hint: 'Site evaluation, positioning & ROI modeling' },
+        { value: 'tourism infrastructure', label: 'Tourism Infrastructure', hint: 'Experience centers, wayside amenities & parks' },
+      ],
+    },
+    {
+      value: 'Architecture & Civil',
+      label: 'Architecture & Civil',
+      hint: 'Master planning, structural design & execution',
+      img: 'Modern Glass Office at Golden Hour.png',
+      tag: '02 / Architecture & Civil',
+      title: 'Architecture & Civil Engineering',
+      copy: 'Climate-responsive design, structural engineering, and turnkey civil execution built for Odisha’s coastal & urban terrain.',
+      placeholder: 'e.g., A 15,000 sq ft commercial complex in Bhubaneswar, looking for architectural design and supervision...',
+      subOptions: [
+        { value: 'a commercial or corporate building', label: 'Commercial / Corporate', hint: 'Offices, retail hubs & mixed-use spaces' },
+        { value: 'a residential villa or estate', label: 'Residential Villa / Estate', hint: 'Custom private homes & plotted developments' },
+        { value: 'a hospitality or institutional project', label: 'Hospitality / Institutional', hint: 'Hotels, campuses & public buildings' },
+        { value: 'renovation & structural upgrade', label: 'Renovation & Upgrade', hint: 'Adaptive reuse & structural strengthening' },
+      ],
+    },
+    {
+      value: 'Interior Design',
+      label: 'Interior Design',
+      hint: 'Luxury residences, hospitality suites & workspaces',
+      img: 'Modern Luxury Living Room with Golden Halo Chandelier.png',
+      tag: '03 / Interior Design',
+      title: 'Bespoke Interior Environments',
+      copy: 'Warm timber, natural stone, bespoke lighting, and functional spatial flow tailored for living and working.',
+      placeholder: 'e.g., A 4BHK residence or executive suite with custom lighting and natural stone finishes...',
+      subOptions: [
+        { value: 'residential luxury living', label: 'Residential Luxury Living', hint: 'Apartments, penthouses & private villas' },
+        { value: 'hospitality suites & lobby', label: 'Hospitality Suites & Lobby', hint: 'Guest rooms, lounges & dining spaces' },
+        { value: 'an executive workspace', label: 'Executive Workspace', hint: 'Boardrooms, studios & corporate floors' },
+        { value: 'a turnkey fit-out', label: 'Turnkey Fit-Out', hint: 'End-to-end styling, joinery & procurement' },
+      ],
+    },
+    {
+      value: 'Souvenirs & Merchandise',
+      label: 'Souvenirs & Merchandise',
+      hint: 'Authentic Odisha crafts, corporate & retail sourcing',
+      img: 'Modern Branded Souvenirs Showcase.jpg',
+      tag: '04 / Souvenirs & Merchandise',
+      title: 'Authentic Odisha Craft Sourcing',
+      copy: 'Direct artisan partnerships for curated corporate gifting, hotel retail corners, and institutional merchandise.',
+      placeholder: 'e.g., 250 curated Pattachitra & stone-craft gift hampers for an upcoming summit...',
+      subOptions: [
+        { value: 'corporate & event gifting', label: 'Corporate & Event Gifting', hint: 'Bespoke hampers & conference keepsakes' },
+        { value: 'hotel & institutional procurement', label: 'Hotel Procurement', hint: 'In-room amenities & cultural merchandise' },
+        { value: 'retail & gallery curation', label: 'Retail & Gallery Curation', hint: 'Curated collections for stores & boutiques' },
+        { value: 'a custom artisan commission', label: 'Custom Artisan Commission', hint: 'Co-designed pieces with Odisha master artisans' },
+      ],
+    },
+    {
+      value: 'a multi-disciplinary collaboration',
+      label: 'Something Else',
+      hint: 'Multi-disciplinary project or general consultation',
+      img: 'Modern Glass Corporate Campus.png',
+      tag: 'Custom Advisory',
+      title: 'Integrated Multi-Sector Support',
+      copy: 'Need a combination of advisory, architecture, interiors, and sourcing? Tell us what you are envisioning.',
+      placeholder: 'Share a brief note on your project, location, and how we can help...',
+      subOptions: [
+        { value: 'a multi-discipline project', label: 'Multi-Discipline Project', hint: 'Combining architecture, interiors & sourcing' },
+        { value: 'land & investment consultation', label: 'Land & Investment', hint: 'Evaluating opportunities across Odisha' },
+        { value: 'a partnership or vendor inquiry', label: 'Partnership Inquiry', hint: 'Collaborating with The S-ACE team' },
+        { value: 'an exploratory conversation', label: 'General Consultation', hint: 'Initial conversation with our principals' },
+      ],
+    },
+  ];
+
+  const TIMELINES = [
+    { value: 'immediately', label: 'Immediately', hint: 'Ready to begin right away' },
+    { value: 'within 1–3 months', label: 'Within 1–3 months', hint: 'Active planning & scoping' },
+    { value: 'within 3–6 months', label: 'Within 3–6 months', hint: 'Early feasibility & budgeting' },
+    { value: 'at our convenience', label: 'Just exploring', hint: 'Gathering ideas and options' },
+  ];
+
+  function getBudgetsForService(service) {
+    if (service === 'Souvenirs & Merchandise') {
+      return [
+        { value: 'under ₹2 Lakhs', label: 'Under ₹2 Lakhs', hint: 'Small batch or sample curation' },
+        { value: '₹2L – ₹10 Lakhs', label: '₹2L – ₹10 Lakhs', hint: 'Corporate gifting or boutique stock' },
+        { value: '₹10L – ₹25 Lakhs', label: '₹10L – ₹25 Lakhs', hint: 'Institutional or hotel-wide supply' },
+        { value: '₹25 Lakhs+', label: '₹25 Lakhs+', hint: 'Large-scale multi-location procurement' },
+        { value: 'to be discussed together', label: 'Discuss together', hint: 'We can estimate scope on a call' },
+      ];
+    }
+    return [
+      { value: '₹10L – ₹25 Lakhs', label: '₹10L – ₹25 Lakhs', hint: 'Focused interior or advisory scope' },
+      { value: '₹25L – ₹75 Lakhs', label: '₹25L – ₹75 Lakhs', hint: 'Full-home interiors or boutique build' },
+      { value: '₹75L – ₹2 Crore', label: '₹75L – ₹2 Crore', hint: 'Commercial, villa or resort phase' },
+      { value: '₹2 Crore+', label: '₹2 Crore+', hint: 'Large-scale hospitality or civil development' },
+      { value: 'to be discussed together', label: 'Discuss together', hint: 'We can estimate scope on a call' },
+    ];
+  }
+
+  const state = {
+    activeTray: null, // 'service' | 'subType' | 'timeline' | 'budget' | null
+    isSubmitting: false,
+    submittedMode: null, // 'api' | 'manual' | null
+    catalogItems: 0,
+    touched: false,
+    data: {
+      service: SERVICES[0].value,
+      subType: SERVICES[0].subOptions[0].value,
+      timeline: 'within 1–3 months',
+      budget: 'to be discussed together',
+      message: '',
+      name: '',
+      email: '',
+      phone: '',
+    },
+  };
+
+  function escapeHtml(str) {
+    return String(str || '').replace(/[&<>"']/g, ch => ({
+      '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
+    }[ch]));
+  }
+
+  function getServiceConfig(val) {
+    return SERVICES.find(s => s.value === val) || SERVICES[0];
+  }
+
+  function showError(msg) {
+    errorEl.textContent = msg;
+    errorEl.classList.remove('hidden');
+  }
+
+  function clearError() {
+    errorEl.textContent = '';
+    errorEl.classList.add('hidden');
+  }
+
+  function updateContextPanel() {
+    if (!ctxImg) return;
+    const cfg = getServiceConfig(state.data.service);
+    ctxImg.src = cfg.img;
+    ctxTag.textContent = cfg.tag;
+    ctxTitle.textContent = cfg.title;
+    ctxCopy.textContent = cfg.copy;
+  }
+
+  function updateChromeUI() {
+    const hasContent = state.touched || Boolean(state.data.message.trim() || state.data.name.trim() || state.data.email.trim() || state.data.phone.trim());
+    resetBtn.classList.toggle('hidden', !hasContent || state.submittedMode !== null);
+    if (catalogBadge) {
+      if (state.catalogItems > 0) {
+        catalogBadge.textContent = `✦ ${state.catalogItems} craft sample${state.catalogItems > 1 ? 's' : ''} noted`;
+        catalogBadge.classList.remove('hidden');
+      } else {
+        catalogBadge.classList.add('hidden');
+      }
+    }
+  }
+
+  function renderTrayOptions(tokenKey) {
+    let options = [];
+    let currentVal = '';
+    let trayTitle = '';
+
+    if (tokenKey === 'service') {
+      options = SERVICES;
+      currentVal = state.data.service;
+      trayTitle = 'Select a service';
+    } else if (tokenKey === 'subType') {
+      options = getServiceConfig(state.data.service).subOptions;
+      currentVal = state.data.subType;
+      trayTitle = 'Select a focus area';
+    } else if (tokenKey === 'timeline') {
+      options = TIMELINES;
+      currentVal = state.data.timeline;
+      trayTitle = 'Preferred timeline';
+    } else if (tokenKey === 'budget') {
+      options = getBudgetsForService(state.data.service);
+      currentVal = state.data.budget;
+      trayTitle = 'Estimated budget';
+    }
+
+    return `
+      <div class="enq-step-enter my-5 p-4 sm:p-5 bg-cream/80 border border-ink/12" role="region" aria-label="${escapeHtml(trayTitle)}">
+        <div class="flex items-center justify-between gap-3 mb-3">
+          <span class="font-mono text-[10.5px] uppercase tracking-[0.14em] text-stone">${escapeHtml(trayTitle)}</span>
+          <button type="button" data-close-tray class="text-[11.5px] text-muted hover:text-ink cursor-pointer bg-transparent border-0 p-0.5">Close &times;</button>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2" role="listbox" aria-label="${escapeHtml(trayTitle)}">
+          ${options.map(opt => {
+            const selected = opt.value === currentVal;
+            return `
+              <button type="button"
+                role="option"
+                aria-selected="${selected ? 'true' : 'false'}"
+                data-tray-key="${tokenKey}"
+                data-tray-val="${escapeHtml(opt.value)}"
+                class="enq-option text-left px-3.5 py-2.5 border cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-dark ${
+                  selected
+                    ? 'border-orange-dark bg-ivory text-ink'
+                    : 'border-ink/12 bg-ivory/55 hover:border-ink/35 hover:bg-ivory text-ink'
+                }">
+                <span class="block text-[13.5px] font-semibold leading-snug ${selected ? 'text-orange-dark' : 'text-ink'}">${escapeHtml(opt.label || opt.value)}</span>
+                ${opt.hint ? `<span class="block text-[11.5px] text-muted mt-0.5 leading-snug">${escapeHtml(opt.hint)}</span>` : ''}
+              </button>
+            `;
+          }).join('')}
+        </div>
+      </div>
+    `;
+  }
+
+  function renderToken(key, displayValue) {
+    const isOpen = state.activeTray === key;
+    return `<button type="button" class="enq-token" data-token="${key}" aria-expanded="${isOpen ? 'true' : 'false'}"><span>${escapeHtml(displayValue)}</span><svg class="i w-3.5 h-3.5 opacity-65 transition-transform duration-200 ${isOpen ? 'rotate-180' : ''}" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>`;
+  }
+
+  function buildPlainTextBrief() {
+    const lines = [
+      'Hello The S-ACE Team,',
+      '',
+      `I am reaching out regarding ${state.data.service} — specifically ${state.data.subType}.`,
+      `We are planning to start ${state.data.timeline}, with an estimated budget ${state.data.budget}.`,
+    ];
+    if (state.catalogItems > 0) {
+      lines.push(`Catalog Samples Requested: ${state.catalogItems}`);
+    }
+    if (state.data.message.trim()) {
+      lines.push('', state.data.message.trim());
+    }
+    lines.push(
+      '',
+      'Best regards,',
+      state.data.name.trim(),
+      [state.data.email.trim(), state.data.phone.trim()].filter(Boolean).join(' · ')
+    );
+    return lines.join('\n');
+  }
+
+  function renderSubmissionResult() {
+    if (state.submittedMode === 'api') {
+      stage.innerHTML = `
+        <div class="enq-step-enter py-6">
+          <div class="w-11 h-11 rounded-full bg-teal/15 text-teal grid place-items-center mb-5">
+            <svg class="i text-xl" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L19 7"/></svg>
+          </div>
+          <h3 class="font-serif font-semibold text-2xl sm:text-3xl text-ink mb-2">Enquiry Received</h3>
+          <p class="text-[15px] text-muted leading-relaxed mb-7 max-w-lg">
+            Thank you, <strong class="text-ink font-semibold">${escapeHtml(state.data.name.trim())}</strong>. Your enquiry regarding <strong class="text-ink font-semibold">${escapeHtml(state.data.service)}</strong> has been received. Our team will get back to you within one business day.
+          </p>
+          <button type="button" id="enqNewBtn" class="inline-flex items-center gap-2 border border-ink/25 hover:border-orange-dark text-ink hover:text-orange-dark px-5 py-3 text-[11.5px] font-mono uppercase tracking-[0.12em] transition-colors cursor-pointer bg-transparent">
+            Start another enquiry
+          </button>
+        </div>
+      `;
+    } else {
+      const briefText = buildPlainTextBrief();
+      const waUrl = `https://wa.me/918079970799?text=${encodeURIComponent(briefText)}`;
+      const mailSubject = `Project Enquiry: ${state.data.service} — ${state.data.name.trim()}`;
+      const mailUrl = `mailto:info@thee-aceconsultancysolutions.com?subject=${encodeURIComponent(mailSubject)}&body=${encodeURIComponent(briefText)}`;
+
+      stage.innerHTML = `
+        <div class="enq-step-enter">
+          <div class="inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.14em] text-orange-dark mb-3">
+            <span class="w-1.5 h-1.5 rounded-full bg-orange"></span>
+            <span>Ready to Send</span>
+          </div>
+          <h3 class="font-serif font-semibold text-2xl sm:text-[28px] text-ink leading-snug mb-2">
+            Your enquiry is ready to send
+          </h3>
+          <p class="text-[13.5px] text-muted leading-relaxed mb-5">
+            Choose how you would like to send your message to our team:
+          </p>
+
+          <blockquote class="mb-6 p-4 sm:p-5 bg-cream/65 border-l-2 border-navy/40 font-serif text-[17px] leading-relaxed text-ink/90 whitespace-pre-line">${escapeHtml(briefText)}</blockquote>
+
+          <div class="flex flex-wrap gap-3 mb-6">
+            <a href="${waUrl}" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 bg-[#169c53] hover:bg-[#128044] text-white px-6 py-3 text-[12px] font-semibold uppercase tracking-[0.1em] transition-colors">
+              <svg class="i text-base" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 00-7.7 13.6L3 21l4.5-1.2A9 9 0 1012 3zM9 8c0 4 3 7 7 7l1-2-2-1-1 1c-1-.5-2-1.5-2.5-2.5l1-1-1-2z"/></svg>
+              <span>Send via WhatsApp</span>
+            </a>
+            <a href="${mailUrl}" class="inline-flex items-center justify-center gap-2 bg-navy hover:bg-orange-dark text-white px-6 py-3 text-[12px] font-semibold uppercase tracking-[0.1em] transition-colors">
+              <svg class="i text-base" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>
+              <span>Open in Email</span>
+            </a>
+            <button type="button" id="enqCopyBtn" class="inline-flex items-center justify-center gap-2 border border-ink/25 hover:border-ink text-ink px-5 py-3 text-[12px] font-semibold uppercase tracking-[0.1em] transition-colors cursor-pointer bg-ivory">
+              <span>Copy Message</span>
+            </button>
+          </div>
+
+          <div class="flex items-center justify-between pt-4 border-t border-ink/10 text-xs">
+            <button type="button" id="enqBackToEdit" class="font-semibold text-muted hover:text-ink bg-transparent border-0 cursor-pointer p-0">
+              &larr; Edit message
+            </button>
+            <button type="button" id="enqNewBtn" class="font-semibold text-orange-dark hover:text-ink bg-transparent border-0 cursor-pointer p-0">
+              Start a new enquiry
+            </button>
+          </div>
+        </div>
+      `;
+
+      document.getElementById('enqCopyBtn')?.addEventListener('click', async e => {
+        const btn = e.currentTarget;
+        try {
+          await navigator.clipboard.writeText(briefText);
+          btn.textContent = '✓ Copied';
+          setTimeout(() => { btn.textContent = 'Copy Message'; }, 2200);
+        } catch {
+          showError('Could not access clipboard — please use WhatsApp or Email above.');
+        }
+      });
+
+      document.getElementById('enqBackToEdit')?.addEventListener('click', () => {
+        state.submittedMode = null;
+        renderLetter();
+      });
+    }
+
+    document.getElementById('enqNewBtn')?.addEventListener('click', resetCorrespondence);
+  }
+
+  function renderLetter() {
+    updateContextPanel();
+    updateChromeUI();
+
+    if (state.submittedMode) {
+      renderSubmissionResult();
+      return;
+    }
+
+    const cfg = getServiceConfig(state.data.service);
+    const serviceDisplay = cfg.label === 'Something Else' ? 'a multi-disciplinary collaboration' : cfg.label;
+    const showTopTray = state.activeTray === 'service' || state.activeTray === 'subType';
+    const showBottomTray = state.activeTray === 'timeline' || state.activeTray === 'budget';
+
+    stage.innerHTML = `
+      <div class="space-y-6">
+        <p class="font-serif italic text-[22px] sm:text-[24px] text-ink/80 leading-snug">
+          Hello The S-ACE Team,
+        </p>
+
+        <!-- Paragraph 1: Service & Focus -->
+        <div class="font-serif text-[21px] sm:text-[25px] leading-[1.68] text-ink">
+          I am reaching out regarding ${renderToken('service', serviceDisplay)} &mdash; specifically ${renderToken('subType', state.data.subType)}.
+        </div>
+        ${showTopTray ? renderTrayOptions(state.activeTray) : ''}
+
+        <!-- Paragraph 2: Timeline & Budget -->
+        <div class="font-serif text-[21px] sm:text-[25px] leading-[1.68] text-ink">
+          We are planning to start ${renderToken('timeline', state.data.timeline)}, with an estimated budget ${renderToken('budget', state.data.budget)}.
+        </div>
+        ${showBottomTray ? renderTrayOptions(state.activeTray) : ''}
+
+        <!-- Project Notes -->
+        <div class="pt-1">
+          <label for="enqMessage" class="block text-[12px] font-medium text-stone mb-1.5">
+            Project details, location, or any notes <span class="text-muted/70">(optional)</span>
+          </label>
+          <textarea id="enqMessage" rows="2" placeholder="${escapeHtml(cfg.placeholder)}" class="enq-line-input text-[15px] leading-[1.7] resize-none overflow-hidden">${escapeHtml(state.data.message)}</textarea>
+        </div>
+
+        <!-- Signature -->
+        <div class="pt-3">
+          <p class="font-serif italic text-[20px] text-ink/80 mb-3">Best regards,</p>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-5 sm:gap-6">
+            <div>
+              <input id="enqName" type="text" autocomplete="name" placeholder="Your full name" value="${escapeHtml(state.data.name)}" class="enq-line-input text-[15px]">
+              <label for="enqName" class="block mt-1.5 font-mono text-[10px] uppercase tracking-[0.12em] text-stone">Name</label>
+            </div>
+            <div>
+              <input id="enqEmail" type="email" autocomplete="email" placeholder="name@company.com" value="${escapeHtml(state.data.email)}" class="enq-line-input text-[15px]">
+              <label for="enqEmail" class="block mt-1.5 font-mono text-[10px] uppercase tracking-[0.12em] text-stone">Email</label>
+            </div>
+            <div>
+              <input id="enqPhone" type="tel" autocomplete="tel" placeholder="+91 98765 43210" value="${escapeHtml(state.data.phone)}" class="enq-line-input text-[15px]">
+              <label for="enqPhone" class="block mt-1.5 font-mono text-[10px] uppercase tracking-[0.12em] text-stone">Phone / WhatsApp</label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Send Row -->
+        <div class="pt-5 border-t border-ink/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <span class="text-[12px] text-muted">Personal reply within 24 hours</span>
+          <button id="enqSubmitBtn" type="submit" class="inline-flex items-center justify-center gap-2.5 bg-navy hover:bg-orange-dark text-white px-7 py-3.5 text-[12px] font-semibold uppercase tracking-[0.11em] border-0 cursor-pointer transition-colors duration-200 disabled:opacity-60 disabled:pointer-events-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-dark shrink-0">
+            <span id="enqSubmitLabel">${state.isSubmitting ? 'Sending...' : 'Send Enquiry'}</span>
+            <svg class="i text-base" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+        </div>
+      </div>
+    `;
+
+    // Bind inline token toggles
+    stage.querySelectorAll('[data-token]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const key = btn.getAttribute('data-token');
+        state.activeTray = state.activeTray === key ? null : key;
+        renderLetter();
+      });
+    });
+
+    // Bind tray close button
+    stage.querySelector('[data-close-tray]')?.addEventListener('click', () => {
+      state.activeTray = null;
+      renderLetter();
+    });
+
+    // Bind tray option selection
+    stage.querySelectorAll('[data-tray-val]').forEach(optBtn => {
+      optBtn.addEventListener('click', () => {
+        const key = optBtn.getAttribute('data-tray-key');
+        const val = optBtn.getAttribute('data-tray-val');
+        state.touched = true;
+        if (key === 'service') {
+          if (state.data.service !== val) {
+            state.data.service = val;
+            const newCfg = getServiceConfig(val);
+            state.data.subType = newCfg.subOptions[0].value;
+            state.data.budget = 'to be discussed together';
+          }
+        } else if (key) {
+          state.data[key] = val;
+        }
+        state.activeTray = null;
+        liveRegion.textContent = `Updated ${key} to ${val}`;
+        renderLetter();
+      });
+    });
+
+    // Bind textarea auto-grow & state sync
+    const msgEl = document.getElementById('enqMessage');
+    if (msgEl) {
+      const resize = () => {
+        msgEl.style.height = 'auto';
+        msgEl.style.height = `${Math.max(58, msgEl.scrollHeight)}px`;
+      };
+      resize();
+      msgEl.addEventListener('input', () => {
+        state.data.message = msgEl.value;
+        resize();
+        updateChromeUI();
+      });
+    }
+
+    // Bind signature inputs
+    const nameEl = document.getElementById('enqName');
+    const emailEl = document.getElementById('enqEmail');
+    const phoneEl = document.getElementById('enqPhone');
+    nameEl?.addEventListener('input', () => { state.data.name = nameEl.value; clearError(); updateChromeUI(); });
+    emailEl?.addEventListener('input', () => { state.data.email = emailEl.value; clearError(); updateChromeUI(); });
+    phoneEl?.addEventListener('input', () => { state.data.phone = phoneEl.value; clearError(); updateChromeUI(); });
+  }
+
+  function validateCorrespondence() {
+    clearError();
+    const name = state.data.name.trim();
+    const email = state.data.email.trim();
+    const phone = state.data.phone.trim();
+
+    if (name.length < 2) {
+      showError('Please sign your name so we know who we are speaking with.');
+      document.getElementById('enqName')?.focus();
+      return false;
+    }
+    if (!email && !phone) {
+      showError('Please leave either an email address or a phone / WhatsApp number so we can reply.');
+      document.getElementById('enqEmail')?.focus();
+      return false;
+    }
+    if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      showError('That email address looks incomplete — could you double-check it?');
+      document.getElementById('enqEmail')?.focus();
+      return false;
+    }
+    if (phone && phone.replace(/\D/g, '').length < 7) {
+      showError('That phone number looks a little short — please include at least 7 digits.');
+      document.getElementById('enqPhone')?.focus();
+      return false;
+    }
+    return true;
+  }
+
+  function resetCorrespondence() {
+    state.activeTray = null;
+    state.isSubmitting = false;
+    state.submittedMode = null;
+    state.touched = false;
+    state.data = {
+      service: SERVICES[0].value,
+      subType: SERVICES[0].subOptions[0].value,
+      timeline: 'within 1–3 months',
+      budget: 'to be discussed together',
+      message: '',
+      name: '',
+      email: '',
+      phone: '',
+    };
+    clearError();
+    renderLetter();
+  }
+
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && state.activeTray) {
+      state.activeTray = null;
+      renderLetter();
+    }
+  });
+
+  resetBtn.addEventListener('click', resetCorrespondence);
+
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    if (state.isSubmitting) return;
+    if (!validateCorrespondence()) return;
+
+    const endpoint = (contactSection?.dataset.endpoint || window.TSACE_ENQUIRY_ENDPOINT || '').trim();
+    const payload = {
+      service: state.data.service,
+      subType: state.data.subType,
+      budget: state.data.budget,
+      timeline: state.data.timeline,
+      message: state.data.message.trim(),
+      name: state.data.name.trim(),
+      email: state.data.email.trim(),
+      phone: state.data.phone.trim(),
+      catalogItems: state.catalogItems,
+      submittedAt: new Date().toISOString(),
+    };
+
+    if (!endpoint) {
+      state.submittedMode = 'manual';
+      renderLetter();
+      return;
+    }
+
+    state.isSubmitting = true;
+    const submitBtn = document.getElementById('enqSubmitBtn');
+    const submitLabel = document.getElementById('enqSubmitLabel');
+    if (submitBtn) submitBtn.disabled = true;
+    if (submitLabel) submitLabel.textContent = 'Sending...';
+    clearError();
+
+    try {
+      const res = await fetch(endpoint, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(payload),
+      });
+      if (!res.ok) throw new Error(`Server responded with ${res.status}`);
+      state.submittedMode = 'api';
+      renderLetter();
+    } catch (err) {
+      showError('We could not send your note right now. Please try again or reach us directly via WhatsApp or Email.');
+      state.isSubmitting = false;
+      if (submitBtn) submitBtn.disabled = false;
+      if (submitLabel) submitLabel.textContent = 'Send Note to Studio';
+    }
+  });
+
+  // Pre-select service category when clicking a discipline CTA
+  document.querySelectorAll('.service-cta').forEach(cta => {
+    cta.addEventListener('click', () => {
+      const targetService = cta.getAttribute('data-service');
+      if (targetService) {
+        const cfg = getServiceConfig(targetService);
+        if (state.data.service !== cfg.value) {
+          state.data.service = cfg.value;
+          state.data.subType = cfg.subOptions[0].value;
+          state.data.budget = 'to be discussed together';
+        }
+        state.touched = true;
+        state.activeTray = null;
+        state.submittedMode = null;
+        renderLetter();
+      }
+    });
+  });
+
+  // Souvenirs catalog request counter
+  const cartCount = document.getElementById('cartCount');
+  const addSampleBtn = document.getElementById('addSampleBtn');
+  if (addSampleBtn && cartCount) {
+    addSampleBtn.addEventListener('click', () => {
+      const current = parseInt(cartCount.textContent || '0', 10) + 1;
+      cartCount.textContent = String(current);
+      state.catalogItems = current;
+      addSampleBtn.textContent = '✓ Added to Inquiry';
+      if (state.data.service !== 'Souvenirs & Merchandise') {
+        const cfg = getServiceConfig('Souvenirs & Merchandise');
+        state.data.service = cfg.value;
+        state.data.subType = cfg.subOptions[0].value;
+        state.data.budget = 'to be discussed together';
+      }
+      state.touched = true;
+      renderLetter();
+    });
+  }
+
+  renderLetter();
+})();
+</script>
+
+<!-- Motion System: GSAP, ScrollTrigger, Lenis & Three.js -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+<script src="js/odisha-atlas.js" defer></script>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  if (window.__tsaceMotionInitialized) return;
+  window.__tsaceMotionInitialized = true;
+
+  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (prefersReduced || typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined') {
+    return;
+  }
+
+  gsap.registerPlugin(ScrollTrigger);
+
+  // Accessible line-mask splitter for <br>-separated display headings
+  function splitLinesIntoMasks(el) {
+    if (!el || el.dataset.splitDone === '1') return [];
+    const plainText = (el.textContent || '').replace(/\s+/g, ' ').trim();
+    if (plainText) el.setAttribute('aria-label', plainText);
+
+    const rawLines = el.innerHTML.split(/<br\s*\/?>/i);
+    el.innerHTML = rawLines
+      .map(lineHtml => (
+        `<span class="split-line-wrap" aria-hidden="true"><span class="split-line-inner">${lineHtml}</span></span>`
+      ))
+      .join('<br>');
+    el.dataset.splitDone = '1';
+    return [...el.querySelectorAll('.split-line-inner')];
+  }
+
+  // Reusable architectural clip-path + inner image scale reveal
+  function revealPlate(container, {
+    fromClip = 'inset(100% 0% 0% 0%)',
+    duration = 1.2,
+    delay = 0,
+    scaleFrom = 1.07,
+    trigger,
+    start = 'top 84%',
+    tl,
+    position = 0,
+  } = {}) {
+    if (!container) return null;
+    const img = container.querySelector('img');
+    const animTarget = tl || gsap;
+
+    const tweenVars = {
+      clipPath: 'inset(0% 0% 0% 0%)',
+      duration,
+      delay: tl ? 0 : delay,
+      ease: 'expo.out',
+      clearProps: 'clipPath',
+    };
+
+    gsap.set(container, { clipPath: fromClip });
+    if (img) gsap.set(img, { scale: scaleFrom });
+
+    if (tl) {
+      tl.to(container, tweenVars, position);
+      if (img) {
+        tl.to(img, { scale: 1, duration: duration + 0.2, ease: 'power2.out', clearProps: 'transform' }, position);
+      }
+      return tl;
+    }
+
+    const scrollTrigger = {
+      trigger: trigger || container,
+      start,
+      once: true,
+    };
+    gsap.to(container, { ...tweenVars, scrollTrigger });
+    if (img) {
+      gsap.to(img, { scale: 1, duration: duration + 0.2, delay, ease: 'power2.out', clearProps: 'transform', scrollTrigger });
+    }
+    return null;
+  }
+
+  // Smooth scrolling via Lenis synced with GSAP ticker & ScrollTrigger
+  function initSmoothScroll() {
+    if (typeof Lenis === 'undefined') return null;
+    document.documentElement.classList.remove('scroll-smooth');
+
+    const lenis = new Lenis({
+      duration: 1.1,
+      easing: t => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+      smoothWheel: true,
+      touchMultiplier: 1.5,
+    });
+
+    lenis.on('scroll', ScrollTrigger.update);
+    gsap.ticker.add(time => lenis.raf(time * 1000));
+    gsap.ticker.lagSmoothing(0);
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', e => {
+        const href = anchor.getAttribute('href');
+        if (!href || href === '#') return;
+        const targetEl = document.querySelector(href);
+        if (!targetEl) return;
+        e.preventDefault();
+        lenis.scrollTo(targetEl, { offset: -88, duration: 1.1 });
+      });
+    });
+
+    window.__tsaceLenis = lenis;
+    return lenis;
+  }
+
+  function initScrollProgress() {
+    const progressEl = document.getElementById('scrollProgress');
+    if (!progressEl) return;
+    gsap.to(progressEl, {
+      scaleX: 1,
+      ease: 'none',
+      scrollTrigger: {
+        trigger: document.documentElement,
+        start: 'top top',
+        end: 'bottom bottom',
+        scrub: 0.15,
+      },
+    });
+  }
+
+  function initHeroAnimation(mm) {
+    const heroSection = document.getElementById('heroSection');
+    const heroMediaWrap = document.getElementById('heroMediaWrap');
+    const heroImage = document.getElementById('heroImage');
+    const heroVeil = document.getElementById('heroVeil');
+    const heroContent = document.getElementById('heroContent');
+    const heroTitle = document.getElementById('heroTitle');
+    const heroDesc = document.getElementById('heroDesc');
+    const heroCtas = document.getElementById('heroCtas');
+    const heroCaption = document.getElementById('heroCaption');
+    const heroScrollCue = document.getElementById('heroScrollCue');
+    if (!heroSection || !heroImage) return;
+
+    const titleLines = splitLinesIntoMasks(heroTitle);
+    const ctaButtons = heroCtas ? [...heroCtas.children] : [];
+
+    gsap.set(heroVeil, { opacity: 1 });
+    gsap.set(heroMediaWrap, { clipPath: 'inset(3% 2.5% 3% 2.5%)' });
+    gsap.set(heroImage, { scale: 1.09 });
+    gsap.set([heroDesc, ...ctaButtons, heroCaption, heroScrollCue].filter(Boolean), { opacity: 0, y: 16 });
+    if (titleLines.length) gsap.set(titleLines, { yPercent: 108 });
+
+    const heroTl = gsap.timeline({ defaults: { ease: 'power3.out' } });
+    heroTl
+      .to(heroMediaWrap, { clipPath: 'inset(0% 0% 0% 0%)', duration: 1.25, ease: 'expo.out', clearProps: 'clipPath' }, 0)
+      .to(heroVeil, { opacity: 0, duration: 1.3, ease: 'power2.out' }, 0.05)
+      .to(heroImage, { scale: 1.01, duration: 1.5, ease: 'power2.out' }, 0)
+      .to(titleLines, { yPercent: 0, duration: 0.95, stagger: 0.09, ease: 'expo.out', clearProps: 'transform' }, 0.2)
+      .to(heroDesc, { opacity: 1, y: 0, duration: 0.8, clearProps: 'transform' }, 0.58)
+      .to(ctaButtons, { opacity: 1, y: 0, duration: 0.7, stagger: 0.1, clearProps: 'transform' }, 0.72)
+      .to([heroCaption, heroScrollCue].filter(Boolean), { opacity: 1, y: 0, duration: 0.7, stagger: 0.08, clearProps: 'transform' }, 0.85);
+
+    // Subtle parallax on desktop & tablet
+    mm.add('(min-width: 768px)', () => {
+      gsap.to(heroImage, {
+        yPercent: 10,
+        ease: 'none',
+        scrollTrigger: {
+          trigger: heroSection,
+          start: 'top top',
+          end: 'bottom top',
+          scrub: true,
+        },
+      });
+      if (heroContent) {
+        gsap.to(heroContent, {
+          y: -26,
+          ease: 'none',
+          scrollTrigger: {
+            trigger: heroSection,
+            start: 'top top',
+            end: 'bottom top',
+            scrub: true,
+          },
+        });
+      }
+      if (heroScrollCue) {
+        gsap.to(heroScrollCue, {
+          opacity: 0,
+          y: 10,
+          ease: 'none',
+          scrollTrigger: {
+            trigger: heroSection,
+            start: 'top top',
+            end: '25% top',
+            scrub: true,
+          },
+        });
+      }
+    });
+  }
+
+  function initServiceRibbonAnimation() {
+    const ribbon = document.getElementById('serviceRibbon');
+    if (!ribbon) return;
+    const grid = ribbon.querySelector('.grid');
+    const items = [...ribbon.querySelectorAll('a')];
+    const nums = items.map(item => item.querySelector('span')).filter(Boolean);
+
+    if (grid) gsap.set(grid, { perspective: 1400 });
+
+    // Transformers-style 3D hinged plate assembly on scroll
+    const tl = gsap.timeline({
+      scrollTrigger: {
+        trigger: ribbon,
+        start: 'top 92%',
+        end: 'top 48%',
+        scrub: 0.65,
+      },
+    });
+
+    items.forEach((item, i) => {
+      const fromX = (i - 1.5) * 70;
+      const fromRotX = i % 2 === 0 ? -68 : 68;
+      const fromRotY = (i - 1.5) * -14;
+      tl.fromTo(
+        item,
+        {
+          opacity: 0,
+          x: fromX,
+          y: i % 2 === 0 ? -42 : 42,
+          z: -160,
+          rotateX: fromRotX,
+          rotateY: fromRotY,
+          scale: 0.82,
+          transformOrigin: 'center center',
+        },
+        {
+          opacity: 1,
+          x: 0,
+          y: 0,
+          z: 0,
+          rotateX: 0,
+          rotateY: 0,
+          scale: 1,
+          ease: 'power3.out',
+          clearProps: 'transform,opacity',
+        },
+        i * 0.08
+      );
+    });
+
+    if (nums.length) {
+      tl.fromTo(
+        nums,
+        { opacity: 0, scale: 1.8, rotateZ: -25 },
+        { opacity: 1, scale: 1, rotateZ: 0, stagger: 0.06, ease: 'back.out(1.6)', clearProps: 'transform,opacity' },
+        0.22
+      );
+    }
+  }
+
+  function initServiceAnimations(mm) {
+    const servicesSection = document.getElementById('services');
+    if (!servicesSection) return;
+
+    gsap.set(servicesSection, { perspective: 1500 });
+
+    // Section Heading: Opposing Wing Interlock
+    const headerWrap = servicesSection.querySelector(':scope > div > div:first-child');
+    if (headerWrap) {
+      gsap.set(headerWrap, { perspective: 1400 });
+      const eyebrow = headerWrap.querySelector('span');
+      const heading = headerWrap.querySelector('h2');
+      const desc = headerWrap.querySelector('p');
+      const headingLines = splitLinesIntoMasks(heading);
+
+      const headerTl = gsap.timeline({
+        scrollTrigger: { trigger: headerWrap, start: 'top 86%', end: 'top 42%', scrub: 0.6 },
+      });
+      if (eyebrow) {
+        headerTl.fromTo(eyebrow, { opacity: 0, x: -60, letterSpacing: '0.35em' }, { opacity: 1, x: 0, letterSpacing: '0.14em', ease: 'power3.out', clearProps: 'transform,opacity,letterSpacing' }, 0);
+      }
+      if (headingLines.length) {
+        headerTl.fromTo(headingLines, { yPercent: 115, rotateX: -45 }, { yPercent: 0, rotateX: 0, stagger: 0.1, ease: 'expo.out', clearProps: 'transform' }, 0.08);
+      }
+      if (desc) {
+        headerTl.fromTo(desc, { opacity: 0, x: 90, rotateY: -22 }, { opacity: 1, x: 0, rotateY: 0, ease: 'power3.out', clearProps: 'transform,opacity' }, 0.14);
+      }
+    }
+
+    // 01: Tourism — 4-Plate Mechanical Shutter + 3D Wing Lock
+    const tourism = document.getElementById('tourism');
+    if (tourism) {
+      gsap.set(tourism, { perspective: 1500 });
+      const mediaBox = tourism.querySelector(':scope > div:first-child');
+      const copyBox = tourism.querySelector(':scope > div:last-child');
+      const mediaImg = mediaBox?.querySelector('img');
+
+      // Inject 4-quadrant armored shutter plates that part like a Transformer iris
+      let shutters = [];
+      if (mediaBox) {
+        mediaBox.style.position = 'relative';
+        const overlay = document.createElement('div');
+        overlay.className = 'pointer-events-none absolute inset-0 z-20 grid grid-cols-2 grid-rows-2';
+        overlay.setAttribute('aria-hidden', 'true');
+        const dirs = [
+          { x: '-102%', y: '-102%' },
+          { x: '102%', y: '-102%' },
+          { x: '-102%', y: '102%' },
+          { x: '102%', y: '102%' },
+        ];
+        shutters = dirs.map((d, idx) => {
+          const plate = document.createElement('div');
+          plate.className = 'bg-navy border border-orange/25';
+          plate.dataset.dx = d.x;
+          plate.dataset.dy = d.y;
+          plate.dataset.idx = String(idx);
+          overlay.appendChild(plate);
+          return plate;
+        });
+        mediaBox.appendChild(overlay);
+      }
+
+      const tl = gsap.timeline({
+        scrollTrigger: { trigger: tourism, start: 'top 88%', end: 'center 48%', scrub: 0.7 },
+      });
+
+      if (mediaBox) {
+        tl.fromTo(
+          mediaBox,
+          { opacity: 0, x: -110, z: -180, rotateY: 28, rotateX: 10, scale: 0.84 },
+          { opacity: 1, x: 0, z: 0, rotateY: 0, rotateX: 0, scale: 1, ease: 'power3.out', clearProps: 'transform,opacity' },
+          0
+        );
+      }
+      if (mediaImg) {
+        tl.fromTo(mediaImg, { scale: 1.24, rotateZ: -2 }, { scale: 1, rotateZ: 0, ease: 'power2.out', clearProps: 'transform' }, 0.08);
+      }
+      shutters.forEach((plate, idx) => {
+        tl.to(
+          plate,
+          { x: plate.dataset.dx, y: plate.dataset.dy, opacity: 0, ease: 'power3.inOut' },
+          0.18 + idx * 0.03
+        );
+      });
+
+      if (copyBox) {
+        const kids = [...copyBox.children];
+        kids.forEach((el, idx) => {
+          tl.fromTo(
+            el,
+            {
+              opacity: 0,
+              x: idx % 2 === 0 ? 100 : 60,
+              y: 35,
+              rotateY: -20,
+              rotateX: 18,
+            },
+            {
+              opacity: 1,
+              x: 0,
+              y: 0,
+              rotateY: 0,
+              rotateX: 0,
+              ease: 'power3.out',
+              clearProps: 'transform,opacity',
+            },
+            0.12 + idx * 0.07
+          );
+        });
+      }
+    }
+
+    // 02 & 03: Architecture (Blueprint-to-Built handles media) & Interior — Mechanical Frame Lock
+    const architecture = document.getElementById('architecture');
+    const interior = document.getElementById('interior');
+    if (architecture) {
+      gsap.set(architecture, { perspective: 1400 });
+      const copyBox = architecture.querySelector(':scope > div:last-child');
+      if (copyBox) {
+        gsap.fromTo(
+          copyBox.children,
+          { opacity: 0, x: -70, y: 40, rotateX: -32, scale: 0.92 },
+          {
+            opacity: 1,
+            x: 0,
+            y: 0,
+            rotateX: 0,
+            scale: 1,
+            stagger: 0.08,
+            ease: 'power3.out',
+            clearProps: 'transform,opacity',
+            scrollTrigger: { trigger: copyBox, start: 'top 88%', end: 'top 48%', scrub: 0.65 },
+          }
+        );
+      }
+    }
+
+    if (interior) {
+      gsap.set(interior, { perspective: 1400 });
+      const copyEls = [...interior.children].slice(1);
+      if (copyEls.length) {
+        gsap.fromTo(
+          copyEls,
+          { opacity: 0, x: 75, y: 40, rotateY: -22, scale: 0.92 },
+          {
+            opacity: 1,
+            x: 0,
+            y: 0,
+            rotateY: 0,
+            scale: 1,
+            stagger: 0.08,
+            ease: 'power3.out',
+            clearProps: 'transform,opacity',
+            scrollTrigger: { trigger: copyEls[0], start: 'top 88%', end: 'top 48%', scrub: 0.65 },
+          }
+        );
+      }
+
+      mm.add('(min-width: 1024px)', () => {
+        gsap.fromTo(
+          interior,
+          { y: 36 },
+          {
+            y: -24,
+            ease: 'none',
+            scrollTrigger: {
+              trigger: interior.parentElement,
+              start: 'top bottom',
+              end: 'bottom top',
+              scrub: true,
+            },
+          }
+        );
+      });
+    }
+
+    // 04: Souvenirs — Opposing Armored Gate Lock (Left & Right Wings Slam Together)
+    const souvenirs = document.getElementById('souvenirs');
+    if (souvenirs) {
+      gsap.set(souvenirs, { perspective: 1500 });
+      const copyBox = souvenirs.querySelector(':scope > div:first-child');
+      const mediaBox = souvenirs.querySelector(':scope > div:last-child');
+      const mediaImg = mediaBox?.querySelector('img');
+
+      const tl = gsap.timeline({
+        scrollTrigger: { trigger: souvenirs, start: 'top 88%', end: 'center 48%', scrub: 0.7 },
+      });
+
+      if (mediaBox) {
+        tl.fromTo(
+          mediaBox,
+          {
+            opacity: 0,
+            x: 130,
+            z: -160,
+            rotateY: -30,
+            rotateZ: 3,
+            scale: 0.82,
+            clipPath: 'inset(0% 45% 0% 45%)',
+          },
+          {
+            opacity: 1,
+            x: 0,
+            z: 0,
+            rotateY: 0,
+            rotateZ: 0,
+            scale: 1,
+            clipPath: 'inset(0% 0% 0% 0%)',
+            ease: 'power3.out',
+            clearProps: 'transform,opacity,clipPath',
+          },
+          0
+        );
+      }
+      if (mediaImg) {
+        tl.fromTo(mediaImg, { scale: 1.2 }, { scale: 1, ease: 'power2.out', clearProps: 'transform' }, 0.05);
+      }
+      if (copyBox) {
+        tl.fromTo(
+          copyBox.children,
+          { opacity: 0, x: -110, rotateY: 26, y: 24 },
+          {
+            opacity: 1,
+            x: 0,
+            rotateY: 0,
+            y: 0,
+            stagger: 0.07,
+            ease: 'power3.out',
+            clearProps: 'transform,opacity',
+          },
+          0.08
+        );
+      }
+    }
+  }
+
+  function initOdishaAnimation(mm) {
+    const section = document.getElementById('odishaDossier');
+    const media = document.getElementById('odishaMedia');
+    const img = document.getElementById('odishaImg');
+    const badge = document.getElementById('odishaBadge');
+    const panel = document.getElementById('odishaPanel');
+    if (!section || !media || !panel) return;
+
+    gsap.set(section, { perspective: 1600 });
+
+    // Scrubbed 3D Monolith Unfold + Alternating Ledger Lock
+    const tl = gsap.timeline({
+      scrollTrigger: { trigger: section, start: 'top 86%', end: 'center 44%', scrub: 0.75 },
+    });
+
+    tl.fromTo(
+      media,
+      {
+        opacity: 0,
+        x: -100,
+        z: -200,
+        rotateY: 32,
+        rotateX: 12,
+        scale: 0.84,
+        clipPath: 'polygon(50% 0%, 50% 0%, 50% 100%, 50% 100%)',
+      },
+      {
+        opacity: 1,
+        x: 0,
+        z: 0,
+        rotateY: 0,
+        rotateX: 0,
+        scale: 1,
+        clipPath: 'polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%)',
+        ease: 'power3.out',
+        clearProps: 'transform,opacity,clipPath',
+      },
+      0
+    );
+
+    if (badge) {
+      tl.fromTo(
+        badge,
+        { opacity: 0, y: -55, scale: 1.25, rotateX: -45 },
+        { opacity: 1, y: 0, scale: 1, rotateX: 0, ease: 'back.out(1.6)', clearProps: 'transform,opacity' },
+        0.35
+      );
+    }
+
+    const intro = panel.querySelector(':scope > div:first-child');
+    const ledger = panel.querySelector(':scope > div:last-child');
+    if (intro) {
+      const eyebrow = intro.querySelector('span');
+      const heading = intro.querySelector('h2');
+      const headingLines = splitLinesIntoMasks(heading);
+      const restIntro = [...intro.children].filter(el => el !== eyebrow && el !== heading);
+
+      if (eyebrow) {
+        tl.fromTo(eyebrow, { opacity: 0, x: 70 }, { opacity: 1, x: 0, ease: 'power3.out', clearProps: 'transform,opacity' }, 0.1);
+      }
+      if (headingLines.length) {
+        tl.fromTo(headingLines, { yPercent: 115, rotateX: -40 }, { yPercent: 0, rotateX: 0, stagger: 0.08, ease: 'expo.out', clearProps: 'transform' }, 0.16);
+      }
+      if (restIntro.length) {
+        tl.fromTo(restIntro, { opacity: 0, x: 90, rotateY: -20 }, { opacity: 1, x: 0, rotateY: 0, stagger: 0.08, ease: 'power3.out', clearProps: 'transform,opacity' }, 0.28);
+      }
+    }
+
+    if (ledger) {
+      [...ledger.children].forEach((row, idx) => {
+        const dir = idx % 2 === 0 ? -110 : 110;
+        tl.fromTo(
+          row,
+          { opacity: 0, x: dir, rotateZ: idx % 2 === 0 ? -2.5 : 2.5, rotateX: -35 },
+          { opacity: 1, x: 0, rotateZ: 0, rotateX: 0, ease: 'power3.out', clearProps: 'transform,opacity' },
+          0.38 + idx * 0.09
+        );
+      });
+    }
+
+    // Continuous parallax on Konark plate (desktop & tablet)
+    mm.add('(min-width: 768px)', () => {
+      if (!img) return;
+      gsap.fromTo(
+        img,
+        { yPercent: -6, scale: 1.12 },
+        {
+          yPercent: 6,
+          scale: 1.12,
+          ease: 'none',
+          scrollTrigger: {
+            trigger: section,
+            start: 'top bottom',
+            end: 'bottom top',
+            scrub: true,
+          },
+        }
+      );
+    });
+  }
+
+  function initAdvantageAnimation(mm) {
+    const section = document.getElementById('advantageSection');
+    const primaryImg = document.getElementById('advantageImgPrimary');
+    const secondaryImg = document.getElementById('advantageImgSecondary');
+    const list = document.getElementById('advantageList');
+    if (!section) return;
+
+    gsap.set(section, { perspective: 1500 });
+
+    const leftCol = section.querySelector('.lg\\:col-span-5');
+    if (leftCol) {
+      const introEls = [...leftCol.children].slice(0, 3);
+      gsap.fromTo(
+        introEls,
+        { opacity: 0, x: -75, rotateY: 20, y: 24 },
+        {
+          opacity: 1,
+          x: 0,
+          rotateY: 0,
+          y: 0,
+          stagger: 0.09,
+          ease: 'power3.out',
+          clearProps: 'transform,opacity',
+          scrollTrigger: { trigger: section, start: 'top 86%', end: 'top 45%', scrub: 0.65 },
+        }
+      );
+    }
+
+    // Dual-plate opposing 3D shear assembly
+    const mediaTl = gsap.timeline({
+      scrollTrigger: { trigger: primaryImg || section, start: 'top 90%', end: 'center 45%', scrub: 0.7 },
+    });
+
+    if (primaryImg) {
+      mediaTl.fromTo(
+        primaryImg,
+        { opacity: 0, x: -110, y: -50, rotateY: 26, rotateZ: -5, scale: 0.84 },
+        { opacity: 1, x: 0, y: 0, rotateY: 0, rotateZ: 0, scale: 1, ease: 'power3.out', clearProps: 'transform,opacity' },
+        0
+      );
+    }
+    if (secondaryImg) {
+      mediaTl.fromTo(
+        secondaryImg,
+        { opacity: 0, x: 110, y: 70, rotateY: -28, rotateZ: 6, scale: 0.82 },
+        { opacity: 1, x: 0, y: 0, rotateY: 0, rotateZ: 0, scale: 1, ease: 'power3.out', clearProps: 'transform,opacity' },
+        0.12
+      );
+    }
+
+    mm.add('(min-width: 1024px)', () => {
+      if (!secondaryImg) return;
+      gsap.fromTo(
+        secondaryImg,
+        { y: 22 },
+        {
+          y: -22,
+          ease: 'none',
+          scrollTrigger: {
+            trigger: primaryImg || section,
+            start: 'top bottom',
+            end: 'bottom top',
+            scrub: true,
+          },
+        }
+      );
+    });
+
+    // Interlocking chassis plates for the 01-04 list
+    if (list) {
+      const listTl = gsap.timeline({
+        scrollTrigger: { trigger: list, start: 'top 88%', end: 'center 45%', scrub: 0.7 },
+      });
+      [...list.children].forEach((row, idx) => {
+        listTl.fromTo(
+          row,
+          {
+            opacity: 0,
+            x: idx % 2 === 0 ? 110 : -90,
+            rotateX: -48,
+            z: -120,
+            transformOrigin: 'top center',
+          },
+          {
+            opacity: 1,
+            x: 0,
+            rotateX: 0,
+            z: 0,
+            ease: 'power3.out',
+            clearProps: 'transform,opacity',
+          },
+          idx * 0.1
+        );
+      });
+    }
+  }
+
+  function initPortfolioAnimation(mm) {
+    const section = document.getElementById('portfolioSection');
+    const video = document.getElementById('portfolioVideo');
+    const panel = document.getElementById('portfolioPanel');
+    const progressEl = document.getElementById('portfolioVideoProgress');
+    if (!section || !panel) return;
+
+    // Mobile (<768px): Cinematic Ken Burns parallax + staggered panel reveal
+    mm.add('(max-width: 767px)', () => {
+      const bg = document.getElementById('portfolioBg');
+      if (bg) {
+        gsap.fromTo(
+          bg,
+          { scale: 1.1, yPercent: -4 },
+          {
+            scale: 1,
+            yPercent: 4,
+            ease: 'none',
+            scrollTrigger: {
+              trigger: section,
+              start: 'top bottom',
+              end: 'bottom top',
+              scrub: true,
+            },
+          }
+        );
+      }
+
+      gsap.from(panel.children, {
+        opacity: 0,
+        y: 20,
+        duration: 0.8,
+        stagger: 0.09,
+        ease: 'power2.out',
+        clearProps: 'transform,opacity',
+        scrollTrigger: { trigger: section, start: 'top 78%', once: true },
+      });
+    });
+
+    // Tablet & Desktop (>=768px): Pinned 300vh scroll-controlled 30s film
+    mm.add('(min-width: 768px)', () => {
+      if (!video) return;
+
+      let rafId = null;
+      let targetTime = 0;
+      let smoothedTime = 0;
+      let duration = 29.85;
+      let scrollTriggerInstance = null;
+      let panelTween = null;
+      let isCleanedUp = false;
+
+      // Never autoplay; ensure video is paused at frame 0
+      video.pause();
+
+      function stopRaf() {
+        if (rafId !== null) {
+          cancelAnimationFrame(rafId);
+          rafId = null;
+        }
+      }
+
+      function syncFrame() {
+        if (isCleanedUp) {
+          stopRaf();
+          return;
+        }
+
+        const diff = targetTime - smoothedTime;
+        if (Math.abs(diff) < 0.002) {
+          smoothedTime = targetTime;
+        } else {
+          smoothedTime += diff * 0.18;
+        }
+
+        const clamped = Math.max(0, Math.min(duration - 0.04, smoothedTime));
+        if (!video.seeking && Math.abs(video.currentTime - clamped) > 0.008) {
+          try {
+            video.currentTime = clamped;
+          } catch {
+            // Ignore transient seek errors while buffering
+          }
+        }
+
+        if (Math.abs(targetTime - smoothedTime) >= 0.002) {
+          rafId = requestAnimationFrame(syncFrame);
+        } else {
+          rafId = null;
+        }
+      }
+
+      function requestFrameSync() {
+        if (rafId === null && !isCleanedUp) {
+          rafId = requestAnimationFrame(syncFrame);
+        }
+      }
+
+      function activateFallbackPoster() {
+        video.classList.add('opacity-0');
+        gsap.set(panel, { opacity: 1, y: 0, clearProps: 'transform,opacity' });
+        if (scrollTriggerInstance) {
+          scrollTriggerInstance.kill();
+          scrollTriggerInstance = null;
+        }
+        if (panelTween) {
+          panelTween.kill();
+          panelTween = null;
+        }
+        ScrollTrigger.refresh();
+      }
+
+      function setupPinnedVideoStage() {
+        if (isCleanedUp || scrollTriggerInstance) return;
+        if (Number.isFinite(video.duration) && video.duration > 0) {
+          duration = video.duration;
+        }
+
+        video.pause();
+        video.classList.remove('opacity-0');
+
+        // Hide content panel initially; reveal at the final cinematic moment (progress ~0.72 -> 0.92)
+        gsap.set(panel, { opacity: 0, y: 36 });
+
+        const stageTl = gsap.timeline({
+          scrollTrigger: {
+            trigger: section,
+            start: 'top top',
+            end: () => `+=${Math.round(window.innerHeight * 3)}`,
+            pin: true,
+            anticipatePin: 1,
+            scrub: true,
+            invalidateOnRefresh: true,
+            onUpdate: self => {
+              targetTime = self.progress * (duration - 0.04);
+              requestFrameSync();
+              if (progressEl) {
+                gsap.set(progressEl, { scaleX: self.progress });
+              }
+            },
+          },
+        });
+
+        // Reveal the existing heading, paragraph & CTA at the final cinematic moment
+        stageTl
+          .to({}, { duration: 0.72 })
+          .to(panel, { opacity: 1, y: 0, duration: 0.2, ease: 'power2.out' })
+          .to({}, { duration: 0.08 });
+
+        scrollTriggerInstance = stageTl.scrollTrigger;
+        panelTween = stageTl;
+        ScrollTrigger.refresh();
+      }
+
+      function onVideoReady() {
+        if (video.readyState >= 2) {
+          setupPinnedVideoStage();
+        }
+      }
+
+      const onError = () => activateFallbackPoster();
+
+      video.addEventListener('loadedmetadata', onVideoReady);
+      video.addEventListener('canplay', onVideoReady);
+      video.addEventListener('error', onError);
+
+      if (video.readyState >= 2) {
+        onVideoReady();
+      } else {
+        video.load();
+      }
+
+      return () => {
+        isCleanedUp = true;
+        stopRaf();
+        video.removeEventListener('loadedmetadata', onVideoReady);
+        video.removeEventListener('canplay', onVideoReady);
+        video.removeEventListener('error', onError);
+        if (scrollTriggerInstance) scrollTriggerInstance.kill();
+        if (panelTween) panelTween.kill();
+        gsap.set(panel, { clearProps: 'transform,opacity' });
+      };
+    });
+  }
+
+  function initContactAnimation() {
+    const section = document.getElementById('contact');
+    if (!section) return;
+
+    const grid = section.querySelector('.grid');
+    if (grid) gsap.set(grid, { perspective: 1500 });
+
+    const leftCol = section.querySelector('.lg\\:col-span-5');
+    const rightCol = section.querySelector('.lg\\:col-span-7');
+
+    const tl = gsap.timeline({
+      scrollTrigger: { trigger: section, start: 'top 86%', end: 'center 52%', scrub: 0.7 },
+    });
+
+    if (leftCol) {
+      tl.fromTo(
+        leftCol,
+        { opacity: 0, x: -120, rotateY: 24, rotateZ: -3, z: -150, scale: 0.88 },
+        { opacity: 1, x: 0, rotateY: 0, rotateZ: 0, z: 0, scale: 1, ease: 'power3.out', clearProps: 'transform,opacity' },
+        0
+      );
+    }
+
+    if (rightCol) {
+      tl.fromTo(
+        rightCol,
+        { opacity: 0, x: 120, rotateY: -24, rotateZ: 3, z: -150, scale: 0.88 },
+        { opacity: 1, x: 0, rotateY: 0, rotateZ: 0, z: 0, scale: 1, ease: 'power3.out', clearProps: 'transform,opacity' },
+        0.06
+      );
+    }
+  }
+
+  function initFooterAnimation(mm) {
+    const footer = document.getElementById('siteFooter');
+    const silhouette = document.getElementById('footerSilhouette');
+    if (!footer) return;
+
+    gsap.set(footer, { perspective: 1400 });
+
+    const cols = footer.querySelectorAll('.grid > div');
+    if (cols.length) {
+      gsap.fromTo(
+        cols,
+        { opacity: 0, y: 65, rotateX: 38, scale: 0.9, transformOrigin: 'bottom center' },
+        {
+          opacity: 1,
+          y: 0,
+          rotateX: 0,
+          scale: 1,
+          stagger: 0.1,
+          ease: 'power3.out',
+          clearProps: 'transform,opacity',
+          scrollTrigger: { trigger: footer, start: 'top 92%', end: 'top 58%', scrub: 0.65 },
+        }
+      );
+    }
+
+    mm.add('(min-width: 768px)', () => {
+      if (!silhouette) return;
+      gsap.fromTo(
+        silhouette,
+        { y: 36, opacity: 0.04 },
+        {
+          y: 0,
+          opacity: 0.12,
+          ease: 'none',
+          scrollTrigger: {
+            trigger: footer,
+            start: 'top bottom',
+            end: 'bottom bottom',
+            scrub: true,
+          },
+        }
+      );
+    });
+  }
+
+  function initBlueprintToBuilt(mm) {
+    const box = document.getElementById('archMediaBox');
+    const photo = document.getElementById('archPhoto');
+    const veil = document.getElementById('archBlueprintVeil');
+    const svg = document.getElementById('archBlueprintSvg');
+    if (!box || !photo || !veil || !svg) return;
+
+    const gridEls = svg.querySelectorAll('#archGrid line');
+    const structEls = svg.querySelectorAll('#archStructure path');
+    const detailEls = svg.querySelectorAll('#archDetails path, #archDetails line');
+
+    function setupBlueprintTimeline(startPos, endPos, scrubVal) {
+      [...gridEls, ...structEls, ...detailEls].forEach(el => {
+        if (typeof el.getTotalLength === 'function') {
+          const len = el.getTotalLength();
+          gsap.set(el, { strokeDasharray: len, strokeDashoffset: len });
+        }
+      });
+
+      gsap.set(photo, { opacity: 0.16, clipPath: 'inset(100% 0% 0% 0%)' });
+      gsap.set(veil, { opacity: 0.94 });
+      gsap.set(svg, { opacity: 1 });
+
+      const tl = gsap.timeline({
+        scrollTrigger: {
+          trigger: box,
+          start: startPos,
+          end: endPos,
+          scrub: scrubVal,
+        },
+      });
+
+      tl.to(gridEls, { strokeDashoffset: 0, duration: 0.28, stagger: 0.03, ease: 'none' }, 0)
+        .to(structEls, { strokeDashoffset: 0, duration: 0.42, stagger: 0.04, ease: 'power1.inOut' }, 0.08)
+        .to(detailEls, { strokeDashoffset: 0, duration: 0.36, stagger: 0.015, ease: 'none' }, 0.22)
+        .to(photo, { opacity: 1, clipPath: 'inset(0% 0% 0% 0%)', duration: 0.52, ease: 'power2.out' }, 0.34)
+        .to(veil, { opacity: 0, duration: 0.44, ease: 'power2.out' }, 0.40)
+        .to(svg, { opacity: 0, duration: 0.28, ease: 'power1.out' }, 0.72);
+    }
+
+    mm.add('(max-width: 767px)', () => {
+      setupBlueprintTimeline('top 92%', 'bottom 30%', 0.45);
+    });
+
+    mm.add('(min-width: 768px)', () => {
+      setupBlueprintTimeline('top 88%', 'center 42%', 0.55);
+    });
+  }
+
+  function initInteriorBlueprintThree(mm) {
+    const box = document.getElementById('interiorMediaBox');
+    const photo = document.getElementById('interiorPhoto');
+    const veil = document.getElementById('interiorBlueprintVeil');
+    const canvas = document.getElementById('interiorThreeCanvas');
+    if (!box || !photo || !veil || !canvas) return;
+
+    function fallbackReveal() {
+      gsap.set(photo, { opacity: 1, clipPath: 'inset(0% 0% 0% 0%)' });
+      gsap.set(veil, { opacity: 0 });
+      gsap.set(canvas, { opacity: 0 });
+    }
+
+    if (typeof THREE === 'undefined') {
+      fallbackReveal();
+      return;
+    }
+
+    let renderer;
+    try {
+      renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true, powerPreference: 'high-performance' });
+    } catch {
+      fallbackReveal();
+      return;
+    }
+
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+
+    const scene = new THREE.Scene();
+    const camera = new THREE.PerspectiveCamera(46, 1, 0.1, 30);
+    camera.position.set(0, 0.04, 3.35);
+
+    const rootGroup = new THREE.Group();
+    scene.add(rootGroup);
+
+    // Helper: build LineSegments from flat [x1,y1,z1, x2,y2,z2, ...] array
+    function makeLineSegments(coords, color, opacity) {
+      const geo = new THREE.BufferGeometry();
+      geo.setAttribute('position', new THREE.Float32BufferAttribute(coords, 3));
+      const mat = new THREE.LineBasicMaterial({ color, transparent: true, opacity });
+      const lines = new THREE.LineSegments(geo, mat);
+      lines.userData.totalVerts = coords.length / 3;
+      geo.setDrawRange(0, 0);
+      return lines;
+    }
+
+    // 1. 3D Room Perspective Shell, Recessed Ceiling Cove & Floor Plinth (#162133 ink)
+    const roomCoords = [
+      // Front portal frame
+      -1.45, 1.38, 1.1,   1.45, 1.38, 1.1,
+       1.45, 1.38, 1.1,   1.45,-1.38, 1.1,
+       1.45,-1.38, 1.1,  -1.45,-1.38, 1.1,
+      -1.45,-1.38, 1.1,  -1.45, 1.38, 1.1,
+      // Back stone feature wall frame
+      -0.82, 0.56,-1.6,   0.82, 0.56,-1.6,
+       0.82, 0.56,-1.6,   0.82,-0.56,-1.6,
+       0.82,-0.56,-1.6,  -0.82,-0.56,-1.6,
+      -0.82,-0.56,-1.6,  -0.82, 0.56,-1.6,
+      // 4 perspective corner rays
+      -1.45, 1.38, 1.1,  -0.82, 0.56,-1.6,
+       1.45, 1.38, 1.1,   0.82, 0.56,-1.6,
+       1.45,-1.38, 1.1,   0.82,-0.56,-1.6,
+      -1.45,-1.38, 1.1,  -0.82,-0.56,-1.6,
+      // Recessed ceiling cove perimeter
+      -0.78, 0.96, 0.65,  0.78, 0.96, 0.65,
+       0.78, 0.96, 0.65,  0.56, 0.66,-1.05,
+       0.56, 0.66,-1.05, -0.56, 0.66,-1.05,
+      -0.56, 0.66,-1.05, -0.78, 0.96, 0.65,
+      // Sofa & rug spatial footprint
+      -0.72,-0.62, 0.45,  0.72,-0.62, 0.45,
+      -0.68,-0.98, 0.85,  0.68,-0.98, 0.85,
+      -0.72,-0.62, 0.45, -0.68,-0.98, 0.85,
+       0.72,-0.62, 0.45,  0.68,-0.98, 0.85,
+    ];
+    const roomLines = makeLineSegments(roomCoords, 0x162133, 0.72);
+    rootGroup.add(roomLines);
+
+    // 2. Flanking Architectural Niches, Timber Fluting & Right Window Mullions (#766a5c stone)
+    const detailCoords = [
+      // Left & right back-wall illuminated niches
+      -0.62, 0.52,-1.58, -0.34, 0.52,-1.58,
+      -0.34, 0.52,-1.58, -0.34,-0.32,-1.58,
+      -0.62, 0.24,-1.58, -0.34, 0.24,-1.58,
+      -0.62,-0.04,-1.58, -0.34,-0.04,-1.58,
+       0.34, 0.52,-1.58,  0.62, 0.52,-1.58,
+       0.34, 0.52,-1.58,  0.34,-0.32,-1.58,
+       0.34, 0.24,-1.58,  0.62, 0.24,-1.58,
+       0.34,-0.04,-1.58,  0.62,-0.04,-1.58,
+      // Left timber wall vertical fluting
+      -1.28, 1.08, 0.45, -1.28,-0.82, 0.45,
+      -1.16, 0.96, 0.05, -1.16,-0.74, 0.05,
+      -1.04, 0.84,-0.35, -1.04,-0.66,-0.35,
+      // Right floor-to-ceiling glazing mullions
+       1.16, 0.96, 0.05,  1.16,-0.82, 0.05,
+       1.02, 0.82,-0.45,  1.02,-0.72,-0.45,
+    ];
+    const detailLines = makeLineSegments(detailCoords, 0x766a5c, 0.58);
+    rootGroup.add(detailLines);
+
+    // 3. 3D Golden Halo Chandelier & Circular Coffee Table (#d94e14 orange-dark)
+    const haloGroup = new THREE.Group();
+    haloGroup.position.set(0.04, 0.62, -0.28);
+    rootGroup.add(haloGroup);
+
+    function createHaloRing(radius, tube, tiltX, tiltZ) {
+      const geo = new THREE.TorusGeometry(radius, tube, 8, 48);
+      const edges = new THREE.EdgesGeometry(geo, 18);
+      const mat = new THREE.LineBasicMaterial({ color: 0xd94e14, transparent: true, opacity: 0.88 });
+      const ring = new THREE.LineSegments(edges, mat);
+      ring.rotation.set(tiltX, 0, tiltZ);
+      return ring;
+    }
+
+    const upperHalo = createHaloRing(0.36, 0.012, Math.PI * 0.44, 0.05);
+    const lowerHalo = createHaloRing(0.25, 0.01, Math.PI * 0.45, -0.06);
+    lowerHalo.position.set(-0.02, -0.14, 0.06);
+    haloGroup.add(upperHalo, lowerHalo);
+
+    // Fine chandelier suspension cables
+    const wireCoords = [
+      -0.30, 0.02, 0.0,  -0.02, 0.36, 0.0,
+       0.30, 0.02, 0.0,   0.02, 0.36, 0.0,
+       0.0, -0.12, 0.22,  0.0,  0.36, 0.0,
+    ];
+    const wireLines = makeLineSegments(wireCoords, 0xd94e14, 0.45);
+    haloGroup.add(wireLines);
+
+    // Foreground circular marble coffee table ring
+    const tableRing = createHaloRing(0.34, 0.012, Math.PI * 0.43, 0);
+    tableRing.position.set(0.01, -0.68, 0.32);
+    rootGroup.add(tableRing);
+
+    function resizeRenderer() {
+      const w = box.clientWidth || 400;
+      const h = box.clientHeight || 400;
+      renderer.setSize(w, h, false);
+      camera.aspect = w / h;
+      camera.updateProjectionMatrix();
+    }
+    resizeRenderer();
+
+    if ('ResizeObserver' in window) {
+      new ResizeObserver(() => {
+        resizeRenderer();
+        renderer.render(scene, camera);
+      }).observe(box);
+    }
+
+    function applyThreeProgress(p) {
+      const roomDraw = Math.min(1, p / 0.42);
+      const detailDraw = Math.min(1, Math.max(0, (p - 0.12) / 0.38));
+      const wireDraw = Math.min(1, Math.max(0, (p - 0.18) / 0.30));
+
+      roomLines.geometry.setDrawRange(0, Math.floor(roomLines.userData.totalVerts * roomDraw));
+      detailLines.geometry.setDrawRange(0, Math.floor(detailLines.userData.totalVerts * detailDraw));
+      wireLines.geometry.setDrawRange(0, Math.floor(wireLines.userData.totalVerts * wireDraw));
+
+      const haloScale = 0.78 + 0.22 * Math.min(1, p / 0.45);
+      haloGroup.scale.setScalar(haloScale);
+      upperHalo.rotation.y = (p - 0.5) * 0.45;
+      lowerHalo.rotation.y = -(p - 0.5) * 0.55;
+      tableRing.scale.setScalar(0.84 + 0.16 * Math.min(1, p / 0.5));
+
+      // Subtle 3D spatial camera dolly & gentle perspective shift
+      camera.position.x = Math.sin(p * Math.PI) * 0.14;
+      camera.position.y = 0.08 - p * 0.06;
+      camera.position.z = 3.55 - p * 0.28;
+      camera.lookAt(0, 0, -0.3);
+
+      renderer.render(scene, camera);
+    }
+
+    function setupInteriorTimeline(startPos, endPos, scrubVal) {
+      gsap.set(photo, { opacity: 0.16, clipPath: 'inset(100% 0% 0% 0%)' });
+      gsap.set(veil, { opacity: 0.94 });
+      gsap.set(canvas, { opacity: 1 });
+      applyThreeProgress(0);
+
+      const proxy = { p: 0 };
+      const tl = gsap.timeline({
+        scrollTrigger: {
+          trigger: box,
+          start: startPos,
+          end: endPos,
+          scrub: scrubVal,
+        },
+      });
+
+      tl.to(proxy, {
+        p: 1,
+        duration: 1,
+        ease: 'none',
+        onUpdate: () => applyThreeProgress(proxy.p),
+      }, 0)
+        .to(photo, { opacity: 1, clipPath: 'inset(0% 0% 0% 0%)', duration: 0.50, ease: 'power2.out' }, 0.34)
+        .to(veil, { opacity: 0, duration: 0.44, ease: 'power2.out' }, 0.40)
+        .to(canvas, { opacity: 0, duration: 0.28, ease: 'power1.out' }, 0.72);
+    }
+
+    mm.add('(max-width: 767px)', () => {
+      setupInteriorTimeline('top 92%', 'bottom 30%', 0.45);
+    });
+
+    mm.add('(min-width: 768px)', () => {
+      setupInteriorTimeline('top 88%', 'center 42%', 0.55);
+    });
+  }
+
+  function initMatchCuts() {
+    // 1. Interior Golden Halo Chandelier reticle
+    const interiorBox = document.getElementById('interiorMediaBox');
+    const haloReticle = document.getElementById('interiorHaloReticle');
+    if (interiorBox && haloReticle) {
+      const rings = haloReticle.querySelectorAll('ellipse, circle');
+      gsap.timeline({
+        scrollTrigger: {
+          trigger: interiorBox,
+          start: 'top 76%',
+          end: 'bottom 24%',
+          scrub: 0.6,
+        },
+      })
+        .fromTo(haloReticle, { opacity: 0 }, { opacity: 0.85, duration: 0.35, ease: 'power1.out' }, 0)
+        .fromTo(rings, { scale: 0.9, transformOrigin: 'center center' }, { scale: 1.04, duration: 0.65, stagger: 0.06, ease: 'none' }, 0)
+        .to(haloReticle, { opacity: 0, duration: 0.3, ease: 'power1.in' }, 0.7);
+    }
+
+    // 2. Souvenirs Carved-Texture architectural registration hairline
+    const souvenirsBox = document.getElementById('souvenirsMediaBox');
+    const carveMotif = document.getElementById('souvenirsCarveMotif');
+    if (souvenirsBox && carveMotif) {
+      gsap.timeline({
+        scrollTrigger: {
+          trigger: souvenirsBox,
+          start: 'top 78%',
+          end: 'bottom 28%',
+          scrub: 0.5,
+        },
+      })
+        .fromTo(carveMotif, { opacity: 0 }, { opacity: 0.75, duration: 0.35 }, 0)
+        .to(carveMotif, { opacity: 0, duration: 0.3 }, 0.7);
+    }
+
+    // 3. Konark Stone Carved-Wheel reticle on Odisha Dossier
+    const odishaMedia = document.getElementById('odishaMedia');
+    const odishaReticle = document.getElementById('odishaCarveReticle');
+    if (odishaMedia && odishaReticle) {
+      gsap.timeline({
+        scrollTrigger: {
+          trigger: odishaMedia,
+          start: 'top 76%',
+          end: 'center 25%',
+          scrub: 0.5,
+        },
+      })
+        .fromTo(odishaReticle, { opacity: 0, scale: 0.94 }, { opacity: 0.8, scale: 1, duration: 0.45, ease: 'power2.out' }, 0)
+        .to(odishaReticle, { opacity: 0, duration: 0.3, ease: 'power1.in' }, 0.7);
+    }
+
+    // 4. Portfolio Match-Cut Optical Bridge (Halo -> Resort Reflection Horizon) across all viewports
+    const portfolioSection = document.getElementById('portfolioSection');
+    const matchCut = document.getElementById('portfolioMatchCut');
+    const halo = document.getElementById('matchCutHalo');
+    const horizon = document.getElementById('matchCutHorizon');
+    if (portfolioSection && matchCut && halo && horizon) {
+      gsap.timeline({
+        scrollTrigger: {
+          trigger: portfolioSection,
+          start: 'top 85%',
+          end: 'top 12%',
+          scrub: 0.5,
+        },
+      })
+        .fromTo(matchCut, { opacity: 0 }, { opacity: 0.85, duration: 0.3 }, 0)
+        .fromTo(halo, { attr: { rx: 74, ry: 26 }, opacity: 0.85 }, { attr: { rx: 190, ry: 2 }, opacity: 0.4, duration: 0.65, ease: 'power2.inOut' }, 0.15)
+        .fromTo(horizon, { scaleX: 0.35, transformOrigin: 'center center' }, { scaleX: 1, duration: 0.55, ease: 'power2.out' }, 0.2)
+        .to(matchCut, { opacity: 0, duration: 0.25 }, 0.75);
+    }
+  }
+
+  // Initialize all cinematic motion modules once
+  const mm = gsap.matchMedia();
+  initSmoothScroll();
+  initScrollProgress();
+  initHeroAnimation(mm);
+  initServiceAnimations(mm);
+  initBlueprintToBuilt(mm);
+  initInteriorBlueprintThree(mm);
+  initMatchCuts();
+  initOdishaAnimation(mm);
+  initAdvantageAnimation(mm);
+  initPortfolioAnimation(mm);
+  initContactAnimation();
+  initFooterAnimation(mm);
+
+  window.addEventListener('load', () => ScrollTrigger.refresh());
+});
+</script>
+</body>
+</html>

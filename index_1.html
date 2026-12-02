@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth scroll-pt-24">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#faf7f2">
+<meta name="description" content="The S-ACE Consultancy & Services & Trading — tourism, architecture, interiors and merchandise procurement.">
+<title>The S-ACE | Come with a vision, Accomplishment is our Mission</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        ivory: '#faf7f2',
+        cream: '#fcf4ea',
+        sand: '#f1ece1',
+        orange: {
+          DEFAULT: '#ff6b35',
+          dark: '#e85d04',
+        },
+        teal: '#0d9488',
+        ink: '#1e293b',
+        muted: '#64748b',
+        navy: '#0f172a',
+      },
+      fontFamily: {
+        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+        sans: ['"DM Sans"', 'Arial', 'sans-serif'],
+      },
+      boxShadow: {
+        soft: '0 18px 50px rgba(31, 41, 55, 0.10)',
+        card: '0 8px 24px rgba(30, 41, 59, 0.08)',
+        btn: '0 5px 14px rgba(255, 107, 53, 0.22)',
+      },
+    },
+  },
+};
+</script>
+<style>
+  .i { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+  .i .f { fill: currentColor; stroke: none; }
+</style>
+</head>
+<body class="bg-ivory text-ink font-sans antialiased overflow-x-hidden selection:bg-orange selection:text-white">
+
+<!-- Header -->
+<header class="sticky top-0 z-50 h-[70px] md:h-[78px] bg-ivory/95 backdrop-blur-md border-b border-ink/10 flex items-center">
+  <div class="w-full max-w-[1200px] mx-auto px-4 sm:px-7 flex items-center justify-between gap-4 lg:gap-6">
+    <a href="#home" aria-label="The S-ACE home" class="flex items-center shrink-0">
+      <img src="Modern Orange-Blue Skyline Logo.png" alt="The S-ACE Consultancy &amp; Services &amp; Trading" class="h-9 sm:h-10 md:h-[46px] w-auto object-contain block">
+    </a>
+
+    <!-- Desktop Navigation -->
+    <nav id="navLinks" class="hidden lg:flex items-center gap-5 xl:gap-6 text-xs font-bold whitespace-nowrap">
+      <a href="#home" class="relative py-2.5 text-orange after:content-[''] after:absolute after:left-0 after:right-0 after:bottom-0.5 after:h-0.5 after:bg-orange">Home</a>
+      <a href="#tourism" class="py-2.5 hover:text-orange transition-colors">Tourism &amp; Hospitality</a>
+      <a href="#architecture" class="py-2.5 hover:text-orange transition-colors">Architecture &amp; Civil</a>
+      <a href="#interior" class="py-2.5 hover:text-orange transition-colors">Interior Design</a>
+      <a href="#souvenirs" class="py-2.5 hover:text-orange transition-colors">Souvenirs &amp; Shop</a>
+      <a href="#contact" class="py-2.5 hover:text-orange transition-colors">Contact Us</a>
+    </nav>
+
+    <!-- Actions -->
+    <div class="flex items-center gap-2.5 sm:gap-3.5">
+      <a href="tel:+918079970799" class="hidden sm:inline-flex items-center justify-center gap-2 rounded-full bg-orange hover:bg-orange-dark text-white text-xs font-extrabold px-4 lg:px-5 py-3 shadow-btn transition-all hover:-translate-y-0.5 whitespace-nowrap">
+        <svg class="i text-base" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg>
+        +91 80799 70799
+      </a>
+      <a href="#souvenirs" aria-label="Shopping cart" class="relative w-9 h-9 grid place-items-center text-ink hover:text-orange transition-colors">
+        <svg class="i text-2xl" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.5 11h10L20 7H6M9 20h.01M17 20h.01"/></svg>
+        <b id="cartCount" class="absolute -right-0.5 -top-0.5 bg-orange text-white rounded-full text-[10px] w-[17px] h-[17px] grid place-items-center font-bold">0</b>
+      </a>
+      <button id="menuToggle" aria-label="Open navigation" aria-expanded="false" class="lg:hidden w-9 h-9 grid place-items-center text-2xl text-ink bg-transparent border-0 cursor-pointer">☰</button>
+    </div>
+  </div>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobileMenu" class="hidden lg:hidden absolute top-[70px] md:top-[78px] left-0 right-0 bg-ivory border-b border-ink/10 shadow-xl px-5 sm:px-7 py-5 flex-col gap-2 z-50">
+    <a href="#home" class="py-2.5 text-sm font-bold text-orange border-b border-ink/5">Home</a>
+    <a href="#tourism" class="py-2.5 text-sm font-bold hover:text-orange border-b border-ink/5">Tourism &amp; Hospitality</a>
+    <a href="#architecture" class="py-2.5 text-sm font-bold hover:text-orange border-b border-ink/5">Architecture &amp; Civil</a>
+    <a href="#interior" class="py-2.5 text-sm font-bold hover:text-orange border-b border-ink/5">Interior Design</a>
+    <a href="#souvenirs" class="py-2.5 text-sm font-bold hover:text-orange border-b border-ink/5">Souvenirs &amp; Shop</a>
+    <a href="#contact" class="py-2.5 text-sm font-bold hover:text-orange">Contact Us</a>
+    <a href="tel:+918079970799" class="mt-2 sm:hidden inline-flex items-center justify-center gap-2 rounded-full bg-orange text-white text-xs font-extrabold px-5 py-3 shadow-btn">
+      <svg class="i text-base" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg>
+      +91 80799 70799
+    </a>
+  </div>
+</header>
+
+<main id="home">
+  <!-- Hero -->
+  <section class="relative isolate overflow-hidden flex items-center min-h-[480px] sm:min-h-[520px] lg:min-h-[550px] bg-[#d7e5e8]">
+    <div class="absolute inset-0 -z-20 bg-cover bg-[60%_center] sm:bg-[center_55%] bg-no-repeat" style="background-image: url('Tropical Resort Sunset by the Sea.png');"></div>
+    <div class="absolute inset-0 -z-10 bg-gradient-to-r from-ivory/95 via-ivory/85 sm:via-ivory/70 to-ivory/20 sm:to-transparent"></div>
+
+    <div class="w-full max-w-[1200px] mx-auto px-4 sm:px-7 py-20 sm:py-24 lg:py-28" data-aos="fade-right">
+      <h1 class="font-serif font-bold text-4xl sm:text-5xl lg:text-[60px] leading-[1.12] tracking-[-0.02em] text-[#14243a] max-w-[520px] mb-4">
+        Come with a vision,<br>Accomplishment<br>is our Mission
+      </h1>
+      <p class="text-sm sm:text-[15px] leading-relaxed text-[#3f4b59] max-w-[430px] mb-6">
+        Consultancy, architecture, interiors and procurement — brought together under one vision.
+      </p>
+      <div class="flex flex-wrap items-center gap-4 sm:gap-6">
+        <a href="#services" class="inline-flex items-center justify-center gap-2 rounded-full bg-orange hover:bg-orange-dark text-white text-xs font-extrabold px-5 py-3.5 shadow-btn transition-all hover:-translate-y-0.5">
+          Explore Our Services <span>→</span>
+        </a>
+        <a href="#contact" class="text-xs sm:text-[13px] font-extrabold border-b border-ink py-2.5 hover:text-orange hover:border-orange transition-colors">
+          Talk to Our Team <span class="text-orange ml-1.5">→</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Slider Dots -->
+    <div class="slider-dots absolute bottom-6 left-1/2 -translate-x-1/2 z-10 flex gap-2.5" aria-label="Hero slide indicators">
+      <button class="active w-3 h-3 rounded-full border-0 bg-orange shadow cursor-pointer transition-all" aria-label="Slide 1"></button>
+      <button class="w-3 h-3 rounded-full border-0 bg-white/80 shadow cursor-pointer transition-all" aria-label="Slide 2"></button>
+      <button class="w-3 h-3 rounded-full border-0 bg-white/80 shadow cursor-pointer transition-all" aria-label="Slide 3"></button>
+    </div>
+
+    <!-- Hero Bottom Curve -->
+    <div class="pointer-events-none absolute left-0 right-0 -bottom-px h-10 sm:h-14 md:h-[70px] z-[2]">
+      <svg viewBox="0 0 1440 70" preserveAspectRatio="none" class="w-full h-full block">
+        <path fill="#fcf4ea" d="M0 70V30C120 6 230 22 330 50 470 80 700 62 1000 48 1200 38 1340 40 1440 46V70z"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Service Ribbon -->
+  <section class="bg-cream border-b border-ink/15" aria-label="Our service areas">
+    <div class="max-w-[1200px] mx-auto px-4 sm:px-7 py-5 sm:py-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-0">
+      <a href="#tourism" data-aos="fade-up" data-aos-delay="0" class="flex items-center sm:justify-center gap-3.5 px-2 lg:px-4 min-h-[46px] sm:border-r lg:border-r border-ink/25 hover:text-orange transition-colors">
+        <span class="text-orange leading-none shrink-0"><svg class="i text-3xl sm:text-[34px]" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22c0-6 1-9 3-12M15 10c-1-4-5-5-9-3 3 0 5 1 6 3M15 10c1-4 5-5 8-3-3 0-5 1-6 3M15 10c-2-3-1-6 1-8 0 3 0 5-1 8M8 22h9"/></svg></span>
+        <strong class="text-xs font-semibold leading-snug max-w-[175px]">Tourism &amp; Hospitality<br>Services</strong>
+      </a>
+      <a href="#architecture" data-aos="fade-up" data-aos-delay="100" class="flex items-center sm:justify-center gap-3.5 px-2 lg:px-4 min-h-[46px] lg:border-r border-ink/25 hover:text-orange transition-colors">
+        <span class="text-orange leading-none shrink-0"><svg class="i text-3xl sm:text-[34px]" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V10M9 21V10M15 21V10M19 21V10M3 10l9-7 9 7zM4 6h16"/></svg></span>
+        <strong class="text-xs font-semibold leading-snug max-w-[175px]">Architecture and Civil<br>Construction Assistance</strong>
+      </a>
+      <a href="#interior" data-aos="fade-up" data-aos-delay="200" class="flex items-center sm:justify-center gap-3.5 px-2 lg:px-4 min-h-[46px] sm:border-r lg:border-r border-ink/25 hover:text-orange transition-colors">
+        <span class="text-orange leading-none shrink-0"><svg class="i text-3xl sm:text-[34px]" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8M5 10v11h14V10M10 21v-6h4v6"/></svg></span>
+        <strong class="text-xs font-semibold leading-snug max-w-[175px]">Interior Designs<br>Assistance</strong>
+      </a>
+      <a href="#souvenirs" data-aos="fade-up" data-aos-delay="300" class="flex items-center sm:justify-center gap-3.5 px-2 lg:px-4 min-h-[46px] hover:text-orange transition-colors">
+        <span class="text-orange leading-none shrink-0"><svg class="i text-3xl sm:text-[34px]" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16v10H4zM3 7h18v4H3zM12 7v14M12 7C9 7 7 6 7 4.5S10 3 12 7c2-4 5-3 5-1.5S15 7 12 7"/></svg></span>
+        <strong class="text-xs font-semibold leading-snug max-w-[175px]">Souvenirs &amp; Merchandise<br>Procurement</strong>
+      </a>
+    </div>
+  </section>
+
+  <!-- Core Services -->
+  <section id="services" class="py-14 sm:py-20">
+    <div class="max-w-[1200px] mx-auto px-4 sm:px-7">
+      <div class="text-center mb-8 sm:mb-10" data-aos="fade-up">
+        <div class="inline-flex items-center justify-center gap-3.5 text-sm font-semibold text-ink">
+          <span class="w-10 sm:w-12 h-px bg-orange"></span>
+          Our Core Services
+          <span class="w-10 sm:w-12 h-px bg-orange"></span>
+        </div>
+        <div class="flex items-center justify-center gap-3 sm:gap-4 mt-2.5">
+          <span class="w-8 sm:w-24 h-[3px] rounded bg-gradient-to-r from-transparent via-orange to-orange/35 -rotate-1"></span>
+          <h2 class="font-serif font-bold text-3xl sm:text-4xl lg:text-5xl leading-tight tracking-[-0.025em]">Four Disciplines. One Vision.</h2>
+          <span class="w-8 sm:w-24 h-[3px] rounded bg-gradient-to-l from-transparent via-orange to-orange/35 rotate-1"></span>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <article id="tourism" data-aos="fade-up" data-aos-delay="0" class="group rounded-2xl overflow-hidden border border-ink/10 bg-gradient-to-b from-[#fffaf4] to-[#fbf1e6] shadow-card transition-all duration-300 hover:-translate-y-1.5 hover:shadow-soft">
+          <div class="h-48 sm:h-52 overflow-hidden bg-[#e9e2d7]">
+            <img loading="lazy" src="Sunlit Stone Temple and Gardens.png" alt="Historic Odisha stone temple architecture" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+          </div>
+          <div class="p-4 sm:p-5">
+            <div class="text-sm font-semibold text-orange">01</div>
+            <h3 class="font-serif font-bold text-lg sm:text-[19px] leading-snug mt-1.5 mb-2">Tourism &amp; Hospitality Services</h3>
+            <p class="text-xs leading-relaxed text-[#7b8494] mb-3.5">Explore Odisha's rich heritage and hospitality opportunities.</p>
+            <a href="#contact" class="text-[11px] font-extrabold text-orange-dark hover:underline">Discover More <span class="ml-1.5">→</span></a>
+          </div>
+        </article>
+
+        <article id="architecture" data-aos="fade-up" data-aos-delay="100" class="group rounded-2xl overflow-hidden border border-ink/10 bg-gradient-to-b from-[#fffaf4] to-[#fbf1e6] shadow-card transition-all duration-300 hover:-translate-y-1.5 hover:shadow-soft">
+          <div class="h-48 sm:h-52 overflow-hidden bg-[#e9e2d7]">
+            <img loading="lazy" src="Modern Glass Office at Golden Hour.png" alt="Contemporary architecture and civil construction" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+          </div>
+          <div class="p-4 sm:p-5">
+            <div class="text-sm font-semibold text-orange">02</div>
+            <h3 class="font-serif font-bold text-lg sm:text-[19px] leading-snug mt-1.5 mb-2">Architecture and Civil Construction Assistance</h3>
+            <p class="text-xs leading-relaxed text-[#7b8494] mb-3.5">From concept to completion, with expertise.</p>
+            <a href="#contact" class="text-[11px] font-extrabold text-orange-dark hover:underline">Discover More <span class="ml-1.5">→</span></a>
+          </div>
+        </article>
+
+        <article id="interior" data-aos="fade-up" data-aos-delay="200" class="group rounded-2xl overflow-hidden border border-ink/10 bg-gradient-to-b from-[#fffaf4] to-[#fbf1e6] shadow-card transition-all duration-300 hover:-translate-y-1.5 hover:shadow-soft">
+          <div class="h-48 sm:h-52 overflow-hidden bg-[#e9e2d7]">
+            <img loading="lazy" src="Modern Luxury Living Room with Golden Halo Chandelier.png" alt="Luxury interior design" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+          </div>
+          <div class="p-4 sm:p-5">
+            <div class="text-sm font-semibold text-orange">03</div>
+            <h3 class="font-serif font-bold text-lg sm:text-[19px] leading-snug mt-1.5 mb-2">Interior Designs Assistance</h3>
+            <p class="text-xs leading-relaxed text-[#7b8494] mb-3.5">Elegant spaces for modern living and working.</p>
+            <a href="#contact" class="text-[11px] font-extrabold text-orange-dark hover:underline">Discover More <span class="ml-1.5">→</span></a>
+          </div>
+        </article>
+
+        <article id="souvenirs" data-aos="fade-up" data-aos-delay="300" class="group rounded-2xl overflow-hidden border border-ink/10 bg-gradient-to-b from-[#fffaf4] to-[#fbf1e6] shadow-card transition-all duration-300 hover:-translate-y-1.5 hover:shadow-soft">
+          <div class="h-48 sm:h-52 overflow-hidden bg-[#e9e2d7]">
+            <img loading="lazy" src="Odisha Handicrafts Heritage Display.png" alt="Handcrafted Odisha art and souvenirs" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+          </div>
+          <div class="p-4 sm:p-5">
+            <div class="text-sm font-semibold text-orange">04</div>
+            <h3 class="font-serif font-bold text-lg sm:text-[19px] leading-snug mt-1.5 mb-2">Souvenirs &amp; Merchandise Procurement</h3>
+            <p class="text-xs leading-relaxed text-[#7b8494] mb-3.5">Authentic products, curated with care.</p>
+            <a href="#contact" class="text-[11px] font-extrabold text-orange-dark hover:underline">Discover More <span class="ml-1.5">→</span></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Odisha Investment Banner -->
+  <section class="relative flex items-center min-h-[340px] sm:min-h-[380px] py-10 overflow-hidden bg-[#e8dfd3]">
+    <div class="absolute inset-0 bg-cover bg-[center_32%] bg-no-repeat" style="background-image: url('Odisha Temple and Coastal Sunset.png');"></div>
+    <div class="absolute inset-0 bg-gradient-to-r from-ivory/25 via-ivory/85 to-ivory/30 lg:from-ivory/10 lg:via-ivory/88 lg:to-ivory/20"></div>
+
+    <!-- Top Wave -->
+    <div class="pointer-events-none absolute top-0 left-0 right-0 h-9 sm:h-14 md:h-[70px] z-[2]">
+      <svg viewBox="0 0 1440 70" preserveAspectRatio="none" class="w-full h-full block">
+        <path fill="#faf7f2" d="M0 0h1440v26C1180 78 930 -8 660 30S210 66 0 18z"/>
+      </svg>
+    </div>
+
+    <div class="relative z-[1] w-full max-w-[1200px] mx-auto px-4 sm:px-7">
+      <div class="text-center lg:text-left lg:ml-[38%] py-10 sm:py-12" data-aos="fade-left">
+        <div class="inline-flex items-center justify-center lg:justify-start gap-2.5 text-sm sm:text-base font-semibold text-[#263548]">
+          <span class="w-7 h-0.5 bg-orange"></span>
+          Investment Opportunities in
+        </div>
+        <h2 class="font-serif font-extrabold text-5xl sm:text-6xl lg:text-[82px] leading-none text-[#746d66] tracking-[-0.01em] my-2">Odisha</h2>
+        <p class="text-sm sm:text-[15px] font-bold text-[#263548] my-3">Tourism • Hospitality • Infrastructure</p>
+        <p class="text-xs sm:text-[15px] font-medium text-[#263548] max-w-[430px] mx-auto lg:mx-0 mb-5 leading-relaxed">
+          Be a part of Odisha's growth story with our expert consultancy and support.
+        </p>
+        <a href="#tourism" class="inline-flex items-center justify-center gap-2 rounded-full bg-white/70 hover:bg-orange text-ink hover:text-white border-[1.5px] border-orange text-xs font-extrabold px-5 py-3 transition-all hover:-translate-y-0.5">
+          Learn More <span>→</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Bottom Wave -->
+    <div class="pointer-events-none absolute -bottom-px left-0 right-0 h-9 sm:h-14 md:h-[70px] z-[2]">
+      <svg viewBox="0 0 1440 70" preserveAspectRatio="none" class="w-full h-full block">
+        <path fill="#faf7f2" d="M0 70h1440V40C1230 -8 960 72 690 34S210 6 0 44z"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="py-16 sm:py-20 lg:py-24">
+    <div class="max-w-[1200px] mx-auto px-4 sm:px-7 grid grid-cols-1 lg:grid-cols-12 items-center gap-10 lg:gap-14">
+      <div class="lg:col-span-7" data-aos="fade-right">
+        <h2 class="font-serif font-bold text-2xl sm:text-3xl flex items-center justify-center lg:justify-start gap-4 mb-8">
+          <span class="w-10 sm:w-14 h-0.5 bg-orange"></span>
+          <span>Why Choose The S-ACE?</span>
+          <span class="w-10 sm:w-14 h-0.5 bg-orange"></span>
+        </h2>
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-5 sm:gap-4">
+          <div class="text-center" data-aos="zoom-in" data-aos-delay="0">
+            <div class="w-[70px] h-[70px] rounded-full bg-gradient-to-br from-[#ffe9dd] to-[#ffdcc9] text-orange grid place-items-center mx-auto mb-3 shadow-[0_5px_16px_rgba(255,107,53,0.10)]">
+              <svg class="i text-[30px]" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 11l4-4 5 2 4-2 5 4-3 3M7 16l3 3 2-1 2 1 3-3-5-4-3 2-3-1z"/></svg>
+            </div>
+            <strong class="text-xs leading-snug block">Expert Consultancy<br>&amp; Guidance</strong>
+          </div>
+          <div class="text-center" data-aos="zoom-in" data-aos-delay="100">
+            <div class="w-[70px] h-[70px] rounded-full bg-gradient-to-br from-[#ffe9dd] to-[#ffdcc9] text-orange grid place-items-center mx-auto mb-3 shadow-[0_5px_16px_rgba(255,107,53,0.10)]">
+              <svg class="i text-[30px]" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.5 2 3-.3 1 3 2.5 1.8-1 3 1 3-2.5 1.8-1 3-3-.3L12 22l-2.5-2-3 .3-1-3L3 15.5l1-3-1-3L5.5 7.7l1-3 3 .3zM8.5 12l2.5 2.5 4.5-5"/></svg>
+            </div>
+            <strong class="text-xs leading-snug block">Trusted by Clients<br>Across Sectors</strong>
+          </div>
+          <div class="text-center" data-aos="zoom-in" data-aos-delay="200">
+            <div class="w-[70px] h-[70px] rounded-full bg-gradient-to-br from-[#ffe9dd] to-[#ffdcc9] text-orange grid place-items-center mx-auto mb-3 shadow-[0_5px_16px_rgba(255,107,53,0.10)]">
+              <svg class="i text-[30px]" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12l4 6-10 12L2 9zM2 9h20M12 21L8 9l4-6 4 6z"/></svg>
+            </div>
+            <strong class="text-xs leading-snug block">Premium Quality<br>&amp; Excellence</strong>
+          </div>
+          <div class="text-center" data-aos="zoom-in" data-aos-delay="300">
+            <div class="w-[70px] h-[70px] rounded-full bg-gradient-to-br from-[#ffe9dd] to-[#ffdcc9] text-orange grid place-items-center mx-auto mb-3 shadow-[0_5px_16px_rgba(255,107,53,0.10)]">
+              <svg class="i text-[30px]" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0116 0v2M4 14h3v5H4zM17 14h3v5h-3zM20 19c0 2-3 3-8 3"/></svg>
+            </div>
+            <strong class="text-xs leading-snug block">Dedicated Support<br>Always</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5 relative h-[250px] sm:h-[320px] max-w-[540px] w-full mx-auto" data-aos="fade-left">
+        <img loading="lazy" src="Modern Glass Corporate Campus.png" alt="Modern glass corporate building" class="absolute left-0 top-0 w-[74%] h-[76%] object-cover rounded-2xl shadow-soft">
+        <img loading="lazy" src="Tropical Resort Sunset by the Sea.png" alt="Luxury tropical resort landscape" class="absolute right-0 lg:-right-4 bottom-0 w-[62%] h-[50%] object-cover rounded-2xl border-[6px] border-white shadow-soft">
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Band -->
+  <section class="relative flex items-center min-h-[330px] sm:min-h-[380px] py-10 overflow-hidden bg-[#0b3a46] text-white">
+    <div class="absolute inset-0 bg-cover bg-[60%_center] sm:bg-[center_55%] bg-no-repeat" style="background-image: url('Black Sedan on a Misty Mountain Highway.png');"></div>
+    <div class="absolute inset-0 bg-gradient-to-r from-[#04242d]/95 via-[#04242d]/80 sm:via-[#04242d]/70 to-[#04242d]/20 sm:to-transparent"></div>
+
+    <!-- Top Wave -->
+    <div class="pointer-events-none absolute top-0 left-0 right-0 h-9 sm:h-14 md:h-[70px] z-[2]">
+      <svg viewBox="0 0 1440 70" preserveAspectRatio="none" class="w-full h-full block">
+        <path fill="#faf7f2" d="M0 0h1440v26C1180 78 930 -8 660 30S210 66 0 18z"/>
+      </svg>
+    </div>
+
+    <div class="relative z-[1] w-full max-w-[1200px] mx-auto px-4 sm:px-7 py-12 sm:py-16" data-aos="fade-right">
+      <h2 class="font-serif font-bold text-3xl sm:text-4xl lg:text-[42px] leading-tight max-w-[440px] mb-3.5">
+        Building possibilities<br>across Odisha
+      </h2>
+      <p class="text-xs sm:text-sm leading-relaxed max-w-[390px] text-white/85 mb-6">
+        From iconic projects to unforgettable experiences, we turn ideas into reality.
+      </p>
+      <a href="#contact" class="inline-flex items-center justify-center gap-2 rounded-full bg-orange hover:bg-orange-dark text-white text-xs font-extrabold px-5 py-3.5 shadow-btn transition-all hover:-translate-y-0.5">
+        Explore Our Portfolio <span>→</span>
+      </a>
+    </div>
+
+    <!-- Bottom Wave -->
+    <div class="pointer-events-none absolute -bottom-px left-0 right-0 h-9 sm:h-14 md:h-[70px] z-[2]">
+      <svg viewBox="0 0 1440 70" preserveAspectRatio="none" class="w-full h-full block">
+        <path fill="#faf7f2" d="M0 70h1440V40C1230 -8 960 72 690 34S210 6 0 44z"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Contact Strip -->
+  <section id="contact" class="relative overflow-hidden text-center py-12 sm:py-14 px-4 bg-gradient-to-r from-[#f7ebdd] via-[#fffaf3] to-[#f7ebdd]">
+    <img src="Odisha Temple Complex Line Art.png" alt="" aria-hidden="true" class="pointer-events-none absolute left-0 bottom-0 h-full w-44 sm:w-64 lg:w-[360px] object-contain object-left-bottom opacity-25 md:opacity-40 mix-blend-multiply">
+    <img src="Minimalist Tropical Palm Beach Footer.png" alt="" aria-hidden="true" class="pointer-events-none absolute right-0 bottom-0 h-full w-48 sm:w-72 lg:w-[440px] object-contain object-right-bottom opacity-30 md:opacity-70">
+
+    <div class="relative z-10 max-w-[720px] mx-auto" data-aos="zoom-in">
+      <h2 class="font-serif font-bold text-2xl sm:text-[28px] leading-snug mb-2">Let's Build Something Extraordinary Together</h2>
+      <p class="text-xs sm:text-[13px] text-muted mb-5">Get in touch with us for your next project or inquiry.</p>
+      <a href="tel:+918079970799" class="inline-flex items-center justify-center gap-2 rounded-full bg-orange hover:bg-orange-dark text-white text-xs font-extrabold px-6 py-3.5 shadow-btn transition-all hover:-translate-y-0.5">
+        Contact Us <span>→</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<!-- Floating Social Dock -->
+<aside class="fixed right-2.5 sm:right-4 top-1/2 -translate-y-1/2 z-40 grid gap-2" aria-label="Social media links">
+  <a href="https://wa.me/918079970799" target="_blank" rel="noopener" aria-label="WhatsApp" class="w-8 h-8 sm:w-10 sm:h-10 rounded-full grid place-items-center text-white bg-[#20c66b] shadow-md transition-transform hover:-translate-x-1"><svg class="i text-base sm:text-xl" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 00-7.7 13.6L3 21l4.5-1.2A9 9 0 1012 3zM9 8c0 4 3 7 7 7l1-2-2-1-1 1c-1-.5-2-1.5-2.5-2.5l1-1-1-2z"/></svg></a>
+  <a href="#" aria-label="X" class="w-8 h-8 sm:w-10 sm:h-10 rounded-full grid place-items-center text-white bg-[#050505] shadow-md transition-transform hover:-translate-x-1"><svg class="i text-base sm:text-xl" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20"/></svg></a>
+  <a href="#" aria-label="Instagram" class="w-8 h-8 sm:w-10 sm:h-10 rounded-full grid place-items-center text-white bg-gradient-to-br from-[#7b36b8] via-[#f02d70] to-[#ff9a32] shadow-md transition-transform hover:-translate-x-1"><svg class="i text-base sm:text-xl" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
+  <a href="#" aria-label="Facebook" class="w-8 h-8 sm:w-10 sm:h-10 rounded-full grid place-items-center text-white bg-[#1877f2] shadow-md transition-transform hover:-translate-x-1"><svg class="i text-base sm:text-xl" viewBox="0 0 24 24" aria-hidden="true"><path class="f" d="M14 8h3V4h-3a4 4 0 00-4 4v2H7v4h3v7h4v-7h3l1-4h-4V8z"/></svg></a>
+  <a href="#" aria-label="YouTube" class="w-8 h-8 sm:w-10 sm:h-10 rounded-full grid place-items-center text-white bg-[#e62117] shadow-md transition-transform hover:-translate-x-1"><svg class="i text-base sm:text-xl" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path class="f" d="M10 9l5 3-5 3z"/></svg></a>
+</aside>
+
+<!-- Footer -->
+<footer class="relative overflow-hidden bg-navy text-slate-50 pt-12 sm:pt-14">
+  <!-- Full-width Temple Skyline on Footer Base -->
+  <div class="pointer-events-none absolute inset-0 z-0 opacity-[0.16] bg-bottom bg-no-repeat bg-[length:100%_auto]" style="background-image: url('Odisha Temple Skyline Silhouette.png');"></div>
+
+  <div class="relative z-10 max-w-[1200px] mx-auto px-4 sm:px-7 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-7 pb-10 sm:pb-12">
+    <div class="lg:col-span-3" data-aos="fade-up" data-aos-delay="0">
+      <a href="#home" class="flex items-center gap-2.5 mb-5">
+        <svg class="w-11 h-11 shrink-0" viewBox="0 0 52 52" aria-hidden="true">
+          <path d="M3 26C12 6 32 0 49 10" fill="none" stroke="#ff6b35" stroke-width="3" stroke-linecap="round"/>
+          <rect x="6" y="28" width="8" height="18" fill="#ff6b35"/>
+          <rect x="17" y="19" width="8" height="27" fill="#1f86c9"/>
+          <rect x="28" y="12" width="8" height="34" fill="#ff6b35"/>
+          <rect x="39" y="22" width="7" height="24" fill="#1f86c9"/>
+          <path d="M3 47h46" stroke="#cbd5e1" stroke-width="2"/>
+        </svg>
+        <div>
+          <strong class="block font-serif font-bold text-xl leading-none tracking-wide text-white">THE S-ACE</strong>
+          <small class="text-[9px] font-bold tracking-wide text-slate-300 whitespace-nowrap">Consultancy &amp; Services &amp; Trading</small>
+        </div>
+      </a>
+      <div class="font-serif italic text-base sm:text-[17px] leading-snug text-[#f5e9dc] max-w-[230px]">
+        “Come with a vision,<br>Accomplishment is our Mission”
+      </div>
+    </div>
+
+    <div class="lg:col-span-2" data-aos="fade-up" data-aos-delay="100">
+      <h4 class="text-sm font-bold text-white mb-4">Quick Navigation</h4>
+      <div class="grid gap-2.5 text-xs text-slate-300">
+        <a href="#home" class="hover:text-orange transition-colors">Home</a>
+        <a href="#tourism" class="hover:text-orange transition-colors">Tourism &amp; Hospitality</a>
+        <a href="#architecture" class="hover:text-orange transition-colors">Architecture &amp; Civil</a>
+        <a href="#interior" class="hover:text-orange transition-colors">Interior Design</a>
+        <a href="#souvenirs" class="hover:text-orange transition-colors">Souvenirs &amp; Shop</a>
+        <a href="#contact" class="hover:text-orange transition-colors">Contact Us</a>
+      </div>
+    </div>
+
+    <div class="lg:col-span-3" data-aos="fade-up" data-aos-delay="200">
+      <h4 class="text-sm font-bold text-white mb-4">Contact Us</h4>
+      <p class="flex items-start gap-2.5 text-xs text-slate-300 mb-3 leading-relaxed">
+        <svg class="i text-base mt-0.5 text-white shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg>
+        <span>+91 80799 70799, +91 80799 60799</span>
+      </p>
+      <p class="flex items-start gap-2.5 text-xs text-slate-300 mb-4 leading-relaxed break-all">
+        <svg class="i text-base mt-0.5 text-[#ffa31a] shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>
+        <span>info@thee-aceconsultancysolutions.com</span>
+      </p>
+      <div class="flex items-center gap-3 mt-4">
+        <a href="#" aria-label="X" class="text-[#94a3b8] hover:-translate-y-0.5 transition-transform"><svg class="i text-[19px]" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20"/></svg></a>
+        <a href="#" aria-label="Instagram" class="text-[#f0316f] hover:-translate-y-0.5 transition-transform"><svg class="i text-[19px]" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
+        <a href="#" aria-label="Facebook" class="text-[#1877f2] hover:-translate-y-0.5 transition-transform"><svg class="i text-[19px]" viewBox="0 0 24 24" aria-hidden="true"><path class="f" d="M14 8h3V4h-3a4 4 0 00-4 4v2H7v4h3v7h4v-7h3l1-4h-4V8z"/></svg></a>
+        <a href="#" aria-label="YouTube" class="text-[#ff2a1f] hover:-translate-y-0.5 transition-transform"><svg class="i text-[19px]" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path class="f" d="M10 9l5 3-5 3z"/></svg></a>
+        <a href="https://wa.me/918079970799" aria-label="WhatsApp" class="text-[#25d366] hover:-translate-y-0.5 transition-transform"><svg class="i text-[19px]" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 00-7.7 13.6L3 21l4.5-1.2A9 9 0 1012 3zM9 8c0 4 3 7 7 7l1-2-2-1-1 1c-1-.5-2-1.5-2.5-2.5l1-1-1-2z"/></svg></a>
+      </div>
+    </div>
+
+    <div class="lg:col-span-4" data-aos="fade-up" data-aos-delay="300">
+      <h4 class="text-sm font-bold text-white mb-4">Quick Inquiry</h4>
+      <form id="inquiryForm" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+        <input name="name" placeholder="Your Name" aria-label="Your name" required class="w-full rounded bg-white text-[#253246] px-2.5 py-2.5 text-[11px] outline-none">
+        <input type="email" name="email" placeholder="Your Email" aria-label="Your email" required class="w-full rounded bg-white text-[#253246] px-2.5 py-2.5 text-[11px] outline-none">
+        <select name="service" aria-label="Select service category" required class="sm:col-span-2 w-full rounded bg-white text-[#253246] px-2.5 py-2.5 text-[11px] outline-none">
+          <option value="">Select Service Category</option>
+          <option>Tourism &amp; Hospitality</option>
+          <option>Architecture &amp; Civil</option>
+          <option>Interior Design</option>
+          <option>Souvenirs &amp; Merchandise</option>
+        </select>
+        <input name="phone" placeholder="Your Phone" aria-label="Your phone" required class="sm:col-span-2 w-full rounded bg-white text-[#253246] px-2.5 py-2.5 text-[11px] outline-none">
+        <textarea name="message" placeholder="Your Message" aria-label="Your message" required class="sm:col-span-2 w-full min-h-[75px] resize-y rounded bg-white text-[#253246] px-2.5 py-2.5 text-[11px] outline-none"></textarea>
+        <button type="submit" class="sm:col-span-2 rounded bg-orange hover:bg-orange-dark text-white py-3 text-xs font-extrabold border-0 cursor-pointer transition-colors">Submit</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="relative z-10 max-w-[1200px] mx-auto px-4 sm:px-7 py-5 pb-9 text-[11px] text-[#aeb9c8] flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
+    <div>© <span id="year"></span> The S-ACE Consultancy &amp; Services &amp; Trading. All Rights Reserved.</div>
+    <div class="flex items-center gap-4">
+      <a href="#" class="hover:text-orange transition-colors">Privacy Policy</a>
+      <a href="#" class="hover:text-orange transition-colors">Terms &amp; Conditions</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to Top -->
+<button id="backTop" aria-label="Back to top" class="hidden fixed bottom-5 right-5 z-40 w-10 h-10 rounded-full bg-navy hover:bg-orange text-white shadow-soft border-0 cursor-pointer transition-colors">↑</button>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+AOS.init({
+  duration: 750,
+  easing: 'ease-out-cubic',
+  once: true,
+  offset: 60,
+});
+
+const menuToggle = document.getElementById('menuToggle');
+const mobileMenu = document.getElementById('mobileMenu');
+menuToggle.addEventListener('click', () => {
+  const isOpen = !mobileMenu.classList.contains('hidden');
+  mobileMenu.classList.toggle('hidden', isOpen);
+  mobileMenu.classList.toggle('flex', !isOpen);
+  menuToggle.textContent = isOpen ? '☰' : '×';
+  menuToggle.setAttribute('aria-expanded', String(!isOpen));
+});
+mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  mobileMenu.classList.add('hidden');
+  mobileMenu.classList.remove('flex');
+  menuToggle.textContent = '☰';
+  menuToggle.setAttribute('aria-expanded', 'false');
+}));
+
+document.getElementById('year').textContent = new Date().getFullYear();
+
+const backTop = document.getElementById('backTop');
+window.addEventListener('scroll', () => {
+  backTop.classList.toggle('hidden', window.scrollY <= 550);
+});
+backTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+const dots = [...document.querySelectorAll('.slider-dots button')];
+let activeDot = 0;
+setInterval(() => {
+  dots[activeDot].classList.remove('bg-orange');
+  dots[activeDot].classList.add('bg-white/80');
+  activeDot = (activeDot + 1) % dots.length;
+  dots[activeDot].classList.remove('bg-white/80');
+  dots[activeDot].classList.add('bg-orange');
+}, 4200);
+
+document.getElementById('inquiryForm').addEventListener('submit', e => {
+  e.preventDefault();
+  alert('The inquiry form is a front-end preview. Connect the official business email or backend endpoint before publishing.');
+});
+</script>
+</body>
+</html>
